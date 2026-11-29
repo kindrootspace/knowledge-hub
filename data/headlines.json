@@ -1,18 +1,33 @@
 {
- "updated": "2026-11-29 01:16 UTC",
+ "updated": "2026-11-29 08:50 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
+    {
+     "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+     "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 29 Nov 2026 07:19:21 GMT"
+    },
     {
      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
      "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 28 Nov 2026 21:22:56 GMT"
     },
     {
-     "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-     "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 29 Nov 2026 00:00:53 GMT"
+     "title": "Spaniards vote in general election with PM Sanchez in tight race",
+     "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 29 Nov 2026 08:04:28 GMT"
+    },
+    {
+     "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+     "link": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 29 Nov 2026 02:37:22 GMT"
+    },
+    {
+     "title": "The Beach Boys co-founder Mike Love dies aged 85",
+     "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 29 Nov 2026 08:19:37 GMT"
     },
     {
      "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
@@ -20,24 +35,9 @@
      "date": "Sat, 28 Nov 2026 22:03:14 GMT"
     },
     {
-     "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
-     "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 28 Nov 2026 16:18:15 GMT"
-    },
-    {
-     "title": "Ministers consider new funding to support terror victims",
-     "link": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 29 Nov 2026 00:00:29 GMT"
-    },
-    {
-     "title": "Pupils to learn financial literacy and how to spot misinformation",
-     "link": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 29 Nov 2026 00:28:45 GMT"
-    },
-    {
-     "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 28 Nov 2026 19:36:59 GMT"
+     "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+     "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 29 Nov 2026 06:55:43 GMT"
     },
     {
      "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
@@ -140,6 +140,16 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Beach Boys co-founder Mike Love dies aged 85",
+     "link": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+     "date": "Sun, 29 Nov 2026 01:29:30 -0500"
+    },
+    {
+     "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+     "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+     "date": "Sat, 28 Nov 2026 21:03:19 -0500"
+    },
+    {
      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
      "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
      "date": "Sat, 28 Nov 2026 17:30:32 -0500"
@@ -168,16 +178,6 @@
      "title": "New wave of Democratic attorneys general may reshape the justice system",
      "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
      "date": "Sat, 28 Nov 2026 05:00:00 -0500"
-    },
-    {
-     "title": "Sudan's lost generation: War is stealing the childhood of millions",
-     "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-     "date": "Fri, 27 Nov 2026 17:54:53 -0500"
-    },
-    {
-     "title": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-     "link": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
-     "date": "Fri, 27 Nov 2026 06:59:02 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Can the US regain influence in the Sahel?",
-     "link": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
-     "date": "Sun, 29 Nov 2026 00:49:29 +0000"
+     "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli",
+     "link": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss",
+     "date": "Sun, 29 Nov 2026 08:24:37 +0000"
     },
     {
-     "title": "Pilot ordered to abort landing as earthquake shakes LAX",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
-     "date": "Sun, 29 Nov 2026 00:25:48 +0000"
+     "title": "Spain votes in snap election dominated by housing and immigration issues",
+     "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
+     "date": "Sun, 29 Nov 2026 08:01:46 +0000"
     },
     {
-     "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-     "date": "Sun, 29 Nov 2026 00:00:47 +0000"
+     "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
+     "link": "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss",
+     "date": "Sun, 29 Nov 2026 07:58:03 +0000"
     },
     {
-     "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
-     "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
-     "date": "Sat, 28 Nov 2026 23:57:47 +0000"
+     "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+     "link": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+     "date": "Sun, 29 Nov 2026 07:13:32 +0000"
     },
     {
-     "title": "Miraculous rescue of boy from borehole in Indonesia",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
-     "date": "Sat, 28 Nov 2026 23:53:41 +0000"
+     "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
+     "link": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+     "date": "Sun, 29 Nov 2026 07:13:27 +0000"
     },
     {
-     "title": "Neo-Nazi organisation marches through Sweden’s capital",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
-     "date": "Sat, 28 Nov 2026 23:37:11 +0000"
+     "title": "Is there still hope for democracy in the Middle East?",
+     "link": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
+     "date": "Sun, 29 Nov 2026 07:11:21 +0000"
     },
     {
-     "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-     "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-     "date": "Sat, 28 Nov 2026 22:52:21 +0000"
+     "title": "Journalism is quietly stifled across Latin America",
+     "link": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
+     "date": "Sun, 29 Nov 2026 06:41:06 +0000"
     },
     {
-     "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-     "date": "Sat, 28 Nov 2026 22:01:23 +0000"
+     "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+     "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+     "date": "Sun, 29 Nov 2026 05:44:12 +0000"
     }
    ]
   },
