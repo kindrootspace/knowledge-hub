@@ -1,18 +1,38 @@
 {
- "updated": "2026-12-04 09:09 UTC",
+ "updated": "2026-12-04 17:59 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 07:12:22 GMT"
+     "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
+     "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 15:32:43 GMT"
+    },
+    {
+     "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
+     "link": "https://www.bbc.co.uk/news/articles/cmdx1l9lze0zo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 13:27:20 GMT"
+    },
+    {
+     "title": "Five killed in explosion at Russian nuclear centre, officials say",
+     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 15:41:38 GMT"
+    },
+    {
+     "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
+     "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 14:19:25 GMT"
+    },
+    {
+     "title": "Moscow's claims of Burnham-Macron call 'a new low', say UK and France",
+     "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 17:30:48 GMT"
     },
     {
      "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
      "link": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 05:58:39 GMT"
+     "date": "Fri, 04 Dec 2026 13:30:23 GMT"
     },
     {
      "title": "Watch: Packages stolen from doorways tracked by BBC",
@@ -20,29 +40,9 @@
      "date": "Fri, 04 Dec 2026 05:59:48 GMT"
     },
     {
-     "title": "Bitcoin hits two-year low over AI encryption fears",
-     "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 08:48:49 GMT"
-    },
-    {
-     "title": "Five reported dead in serious incident at Russian nuclear centre",
-     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 09:00:43 GMT"
-    },
-    {
-     "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
-     "link": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 03 Dec 2026 22:10:56 GMT"
-    },
-    {
-     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 07:16:32 GMT"
-    },
-    {
-     "title": "How 2026 became one of the most exceptional weather years in UK history – and what next year holds",
-     "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 00:56:00 GMT"
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 16:09:39 GMT"
     }
    ]
   },
@@ -50,9 +50,24 @@
    "name": "BBC Business",
    "items": [
     {
-     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 07:16:32 GMT"
+     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+     "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 17:01:21 GMT"
+    },
+    {
+     "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+     "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 12:17:21 GMT"
+    },
+    {
+     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+     "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 14:59:42 GMT"
+    },
+    {
+     "title": "Wall Street to launch all-night share trading",
+     "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 13:26:00 GMT"
     },
     {
      "title": "The biggest revelations of Jensen Huang's week in Washington",
@@ -60,34 +75,19 @@
      "date": "Thu, 03 Dec 2026 22:51:27 GMT"
     },
     {
-     "title": "Bitcoin hits two-year low over AI encryption fears",
-     "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 08:48:49 GMT"
-    },
-    {
-     "title": "Number of billionaires hits record high, banking giant says",
-     "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 01:51:56 GMT"
-    },
-    {
-     "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
-     "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 00:09:49 GMT"
-    },
-    {
      "title": "Why people see totally different social media comments",
      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
      "date": "Fri, 04 Dec 2026 00:14:54 GMT"
     },
     {
-     "title": "Who are the winners and losers from the Scottish Budget?",
-     "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 06:26:00 GMT"
+     "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
+     "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 00:09:49 GMT"
     },
     {
-     "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-     "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 03 Dec 2026 17:49:22 GMT"
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 12:41:08 GMT"
     }
    ]
   },
@@ -120,19 +120,19 @@
      "date": "Wed, 02 Dec 2026 16:56:00 GMT"
     },
     {
-     "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-     "link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-     "date": "Fri, 04 Dec 2026 05:24:32 GMT"
+     "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+     "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+     "date": "Fri, 04 Dec 2026 14:14:50 GMT"
     },
     {
-     "title": "Head of Canada’s human rights museum resigns over Palestine exhibit controversy",
-     "link": "https://www.theguardian.com/world/2026/dec/03/canada-human-rights-museum-palestine",
-     "date": "Thu, 03 Dec 2026 20:07:38 GMT"
+     "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
+     "link": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
+     "date": "Fri, 04 Dec 2026 14:00:55 GMT"
     },
     {
-     "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
-     "link": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
-     "date": "Thu, 03 Dec 2026 17:27:47 GMT"
+     "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+     "link": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+     "date": "Fri, 04 Dec 2026 13:55:17 GMT"
     }
    ]
   },
@@ -140,44 +140,44 @@
    "name": "NPR",
    "items": [
     {
-     "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-     "date": "Fri, 04 Dec 2026 02:12:34 -0500"
+     "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+     "date": "Fri, 04 Dec 2026 12:45:22 -0500"
     },
     {
-     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-     "date": "Fri, 04 Dec 2026 01:32:22 -0500"
+     "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+     "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+     "date": "Fri, 04 Dec 2026 12:42:40 -0500"
     },
     {
-     "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-     "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-     "date": "Thu, 03 Dec 2026 16:55:01 -0500"
+     "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+     "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+     "date": "Fri, 04 Dec 2026 11:21:45 -0500"
     },
     {
-     "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-     "link": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-     "date": "Thu, 03 Dec 2026 14:17:02 -0500"
+     "title": "Remembering Oscar-winning actor Michael Caine",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+     "date": "Fri, 04 Dec 2026 10:33:28 -0500"
     },
     {
-     "title": "Under scrutiny, Smithsonian announces new director of African American museum",
-     "link": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
-     "date": "Thu, 03 Dec 2026 12:48:17 -0500"
+     "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+     "date": "Fri, 04 Dec 2026 09:25:02 -0500"
     },
     {
-     "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-     "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-     "date": "Thu, 03 Dec 2026 12:34:54 -0500"
+     "title": "How confidence hurts you (in sports betting)",
+     "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+     "date": "Fri, 04 Dec 2026 07:00:00 -0500"
     },
     {
-     "title": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
-     "link": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
-     "date": "Thu, 03 Dec 2026 11:20:55 -0500"
+     "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+     "date": "Fri, 04 Dec 2026 06:42:37 -0500"
     },
     {
-     "title": "There's a better way to FaceTime with your grandkids",
-     "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-     "date": "Thu, 03 Dec 2026 10:28:16 -0500"
+     "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+     "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+     "date": "Fri, 04 Dec 2026 06:40:42 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "David Beckham backs Mauricio Pochettino to revive Manchester United",
-     "link": "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss",
-     "date": "Fri, 04 Dec 2026 08:28:11 +0000"
+     "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
+     "link": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss",
+     "date": "Fri, 04 Dec 2026 17:14:47 +0000"
     },
     {
-     "title": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
-     "link": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss",
-     "date": "Fri, 04 Dec 2026 08:22:12 +0000"
+     "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
+     "date": "Fri, 04 Dec 2026 16:59:17 +0000"
     },
     {
-     "title": "Hong Kong court convicts ex-husband, in-laws of Abby Choi’s gruesome murder",
-     "link": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss",
-     "date": "Fri, 04 Dec 2026 08:20:17 +0000"
+     "title": "NSA releases unprecedented alert about cyber security",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/nsa-releases-unprecedented-alert-about-cyber-security?traffic_source=rss",
+     "date": "Fri, 04 Dec 2026 16:44:09 +0000"
     },
     {
-     "title": "Marseille fan charged after violence at Europa League match against Levski",
-     "link": "https://www.aljazeera.com/sports/2026/12/4/marseille-fan-charged-after-violence-at-europa-league-match?traffic_source=rss",
-     "date": "Fri, 04 Dec 2026 08:01:18 +0000"
+     "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+     "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
+     "date": "Fri, 04 Dec 2026 16:16:53 +0000"
     },
     {
-     "title": "Indonesian police report at least 62 people killed in Papua unrest",
-     "link": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
-     "date": "Fri, 04 Dec 2026 07:57:49 +0000"
+     "title": "Woman accused of $100m Medicare fraud extradited to US from Vietnam",
+     "link": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
+     "date": "Fri, 04 Dec 2026 16:15:28 +0000"
     },
     {
-     "title": "Where Soviet tanks once rolled, Uzbekistan and Afghanistan forge new ties",
-     "link": "https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties?traffic_source=rss",
-     "date": "Fri, 04 Dec 2026 07:36:12 +0000"
+     "title": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
+     "link": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
+     "date": "Fri, 04 Dec 2026 16:13:27 +0000"
     },
     {
-     "title": "Israeli settlers want to rid the Holy Land of Christians",
-     "link": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
-     "date": "Fri, 04 Dec 2026 06:48:59 +0000"
+     "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
+     "link": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
+     "date": "Fri, 04 Dec 2026 15:55:12 +0000"
     },
     {
-     "title": "The Gambia’s Barrow seeks re-election on a broken promise",
-     "link": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss",
-     "date": "Fri, 04 Dec 2026 06:47:39 +0000"
+     "title": "Trump defends Jensen Huang after Senate grilling",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
+     "date": "Fri, 04 Dec 2026 15:44:36 +0000"
     }
    ]
   },
@@ -230,8 +230,33 @@
    "name": "Nature",
    "items": [
     {
+     "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
+     "link": "https://www.nature.com/articles/s41586-026-11503-6",
+     "date": ""
+    },
+    {
      "title": "A rare runaway pulsar hurtles away from home",
      "link": "https://www.nature.com/articles/d41586-026-03915-1",
+     "date": ""
+    },
+    {
+     "title": "Why AI alone can’t end language inequality in science",
+     "link": "https://www.nature.com/articles/d41586-026-03959-3",
+     "date": ""
+    },
+    {
+     "title": "What the world’s biggest AI research conference reveals about the future of the field",
+     "link": "https://www.nature.com/articles/d41586-026-02726-8",
+     "date": ""
+    },
+    {
+     "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
+     "link": "https://www.nature.com/articles/d41586-026-03759-9",
+     "date": ""
+    },
+    {
+     "title": "The suns of Jupiter",
+     "link": "https://www.nature.com/articles/d41586-026-03526-w",
      "date": ""
     },
     {
@@ -242,31 +267,6 @@
     {
      "title": "A drug to help keep common breast tumours at bay",
      "link": "https://www.nature.com/articles/d41586-026-03902-6",
-     "date": ""
-    },
-    {
-     "title": "Photochemical isomerization of alkyl pyridines",
-     "link": "https://www.nature.com/articles/s41586-026-11500-9",
-     "date": ""
-    },
-    {
-     "title": "What is Lean? A guide to the software verifying AI maths breakthroughs",
-     "link": "https://www.nature.com/articles/d41586-026-03876-5",
-     "date": ""
-    },
-    {
-     "title": "Jon Clardy obituary: virtuosic detective of natural molecules",
-     "link": "https://www.nature.com/articles/d41586-026-03893-4",
-     "date": ""
-    },
-    {
-     "title": "Meet the moth with a magnificent moustache — November’s best science images",
-     "link": "https://www.nature.com/articles/d41586-026-03794-6",
-     "date": ""
-    },
-    {
-     "title": "NIH plans sweeping preprint mandate that could transform academic publishing",
-     "link": "https://www.nature.com/articles/d41586-026-03969-1",
      "date": ""
     }
    ]
