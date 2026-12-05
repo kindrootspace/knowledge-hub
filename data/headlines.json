@@ -1,13 +1,23 @@
 {
- "updated": "2026-12-05 09:05 UTC",
+ "updated": "2026-12-05 17:59 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
+     "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+     "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 12:57:42 GMT"
+    },
+    {
      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 06:57:02 GMT"
+     "date": "Sat, 05 Dec 2026 10:59:40 GMT"
+    },
+    {
+     "title": "Man Utd game goes ahead after fan protest blocked team bus",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 16:38:39 GMT"
     },
     {
      "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
@@ -15,29 +25,19 @@
      "date": "Sat, 05 Dec 2026 08:53:14 GMT"
     },
     {
-     "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 03:44:06 GMT"
-    },
-    {
-     "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 08:10:36 GMT"
+     "date": "Sat, 05 Dec 2026 17:18:22 GMT"
     },
     {
-     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 08:40:39 GMT"
+     "title": "After the Burnham bounce, is this week the government's first wobble?",
+     "link": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 13:30:12 GMT"
     },
     {
      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 05 Dec 2026 08:54:40 GMT"
-    },
-    {
-     "title": "Meet the face behind a viral AI chatbot",
-     "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 06:56:25 GMT"
     },
     {
      "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
@@ -140,44 +140,44 @@
    "name": "NPR",
    "items": [
     {
-     "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-     "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
-     "date": "Sat, 05 Dec 2026 00:33:26 -0500"
+     "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+     "date": "Sat, 05 Dec 2026 09:22:41 -0500"
     },
     {
-     "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-     "date": "Fri, 04 Dec 2026 22:49:54 -0500"
+     "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+     "date": "Sat, 05 Dec 2026 07:39:58 -0500"
     },
     {
-     "title": "Federal court allows Kennedy Center's main building to close for renovations",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-     "date": "Fri, 04 Dec 2026 15:55:52 -0500"
+     "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+     "date": "Sat, 05 Dec 2026 07:00:00 -0500"
     },
     {
-     "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-     "date": "Fri, 04 Dec 2026 14:43:17 -0500"
+     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+     "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+     "date": "Sat, 05 Dec 2026 05:43:08 -0500"
     },
     {
-     "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-     "date": "Fri, 04 Dec 2026 14:33:51 -0500"
+     "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+     "date": "Sat, 05 Dec 2026 05:02:00 -0500"
     },
     {
-     "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-     "date": "Fri, 04 Dec 2026 12:45:22 -0500"
+     "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+     "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+     "date": "Sat, 05 Dec 2026 05:00:00 -0500"
     },
     {
-     "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-     "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-     "date": "Fri, 04 Dec 2026 12:42:40 -0500"
+     "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+     "date": "Sat, 05 Dec 2026 05:00:00 -0500"
     },
     {
-     "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-     "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-     "date": "Fri, 04 Dec 2026 11:21:45 -0500"
+     "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+     "date": "Sat, 05 Dec 2026 05:00:00 -0500"
     }
    ]
   },
@@ -185,50 +185,55 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
-     "link": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 08:31:15 +0000"
+     "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+     "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 17:15:37 +0000"
     },
     {
-     "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 08:27:25 +0000"
+     "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+     "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 17:04:52 +0000"
     },
     {
-     "title": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game",
-     "link": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 08:17:15 +0000"
+     "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
+     "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 17:00:39 +0000"
     },
     {
-     "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
-     "link": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 08:01:58 +0000"
+     "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+     "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 16:51:11 +0000"
     },
     {
-     "title": "Massive fire engulfs St. Louis warehouse in US",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 07:31:48 +0000"
+     "title": "Rare white lion cubs delight visitors at Pakistan zoo",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 16:35:31 +0000"
     },
     {
-     "title": "Trump names UN envoy Mike Waltz as White House press secretary",
-     "link": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 06:59:57 +0000"
+     "title": "ICE officers shoot and critically injure Texas man",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 16:22:01 +0000"
     },
     {
-     "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
-     "link": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 06:59:50 +0000"
+     "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 15:33:49 +0000"
     },
     {
-     "title": "The peril of affordability politics",
-     "link": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 06:16:32 +0000"
+     "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+     "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 15:20:01 +0000"
     }
    ]
   },
   {
    "name": "Nature",
    "items": [
+    {
+     "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+     "link": "https://www.nature.com/articles/d41586-026-03994-0",
+     "date": ""
+    },
     {
      "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
      "link": "https://www.nature.com/articles/s41586-026-11503-6",
@@ -262,11 +267,6 @@
     {
      "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
      "link": "https://www.nature.com/articles/d41586-026-03759-9",
-     "date": ""
-    },
-    {
-     "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
-     "link": "https://www.nature.com/articles/d41586-026-03976-2",
      "date": ""
     }
    ]
