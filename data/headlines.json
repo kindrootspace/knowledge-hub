@@ -1,9 +1,14 @@
 {
- "updated": "2026-12-06 17:10 UTC",
+ "updated": "2026-12-06 23:23 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
+    {
+     "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 18:46:09 GMT"
+    },
     {
      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
      "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
@@ -25,24 +30,19 @@
      "date": "Sun, 06 Dec 2026 13:48:30 GMT"
     },
     {
-     "title": "One year on from Bondi Beach shooting, Australia remembers",
-     "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 13:04:25 GMT"
-    },
-    {
-     "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-     "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 16:08:49 GMT"
-    },
-    {
-     "title": "Chicago Med star Marlyne Barrett dies aged 48",
-     "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 12:09:52 GMT"
-    },
-    {
      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
      "date": "Sun, 06 Dec 2026 16:45:33 GMT"
+    },
+    {
+     "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+     "link": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 21:45:56 GMT"
+    },
+    {
+     "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+     "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 17:18:09 GMT"
     }
    ]
   },
@@ -53,6 +53,11 @@
      "title": "Business secretary warns against laws to slow AI development",
      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
      "date": "Sun, 06 Dec 2026 14:43:37 GMT"
+    },
+    {
+     "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 18:46:09 GMT"
     },
     {
      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
@@ -83,11 +88,6 @@
      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
      "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
      "date": "Sun, 06 Dec 2026 12:58:27 GMT"
-    },
-    {
-     "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-     "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 10:59:40 GMT"
     }
    ]
   },
@@ -140,6 +140,16 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+     "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+     "date": "Sun, 06 Dec 2026 15:46:57 -0500"
+    },
+    {
+     "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+     "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+     "date": "Sun, 06 Dec 2026 12:13:38 -0500"
+    },
+    {
      "title": "Israeli strike kills Hamas military chief in Gaza",
      "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
      "date": "Sun, 06 Dec 2026 09:55:35 -0500"
@@ -168,16 +178,6 @@
      "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
      "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
      "date": "Sun, 06 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-     "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-     "date": "Sun, 06 Dec 2026 04:20:25 -0500"
-    },
-    {
-     "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-     "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
-     "date": "Sun, 06 Dec 2026 03:53:14 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "US Senator Chuck Schumer announces his retirement in 2029",
-     "link": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 16:49:47 +0000"
+     "title": "Qatar PM says Middle East security must come from within the region",
+     "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 22:19:56 +0000"
     },
     {
-     "title": "Commission says Manchester City officials misled inquiry into club finances",
-     "link": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 16:43:23 +0000"
+     "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 22:07:48 +0000"
     },
     {
-     "title": "Iran’s ski resort where you can hit the slopes before work",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 16:40:45 +0000"
+     "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
+     "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 21:19:03 +0000"
     },
     {
-     "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 16:35:09 +0000"
+     "title": "Five children killed as landslide buries family home in Ecuador",
+     "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 21:17:08 +0000"
     },
     {
-     "title": "One killed, 28 wounded in Somalia clashes",
-     "link": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 16:31:45 +0000"
+     "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 21:14:16 +0000"
     },
     {
-     "title": "Jerusalem Daily: Eisenkot poised to announce government",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 16:06:46 +0000"
+     "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
+     "link": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 21:07:38 +0000"
     },
     {
-     "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-     "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 15:49:09 +0000"
+     "title": "Eisenkot announces new government in Israel",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 21:05:56 +0000"
     },
     {
-     "title": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/zelenskyy-attends-ukraines-army-day-in-kyiv?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 15:39:18 +0000"
+     "title": "How Myanmar was finally held accountable for genocide",
+     "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 20:25:29 +0000"
     }
    ]
   },
