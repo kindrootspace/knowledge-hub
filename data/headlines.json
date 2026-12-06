@@ -1,33 +1,28 @@
 {
- "updated": "2026-12-05 17:59 UTC",
+ "updated": "2026-12-06 00:05 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
+    {
+     "title": "US military executes Fort Hood attacker by firing squad",
+     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 21:48:29 GMT"
+    },
     {
      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
      "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 05 Dec 2026 12:57:42 GMT"
     },
     {
-     "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-     "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 10:59:40 GMT"
+     "title": "Watch: What we know about attack on Pakistan mine",
+     "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 22:59:01 GMT"
     },
     {
-     "title": "Man Utd game goes ahead after fan protest blocked team bus",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 16:38:39 GMT"
-    },
-    {
-     "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-     "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 08:53:14 GMT"
-    },
-    {
-     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 17:18:22 GMT"
+     "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+     "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 20:56:26 GMT"
     },
     {
      "title": "After the Burnham bounce, is this week the government's first wobble?",
@@ -35,14 +30,19 @@
      "date": "Sat, 05 Dec 2026 13:30:12 GMT"
     },
     {
-     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-     "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 08:54:40 GMT"
+     "title": "Two men die in Channel crossing after girl's death",
+     "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 18:59:11 GMT"
     },
     {
      "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
      "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 05 Dec 2026 01:00:02 GMT"
+    },
+    {
+     "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+     "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 06:02:51 GMT"
     }
    ]
   },
@@ -140,6 +140,26 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Young Nigerians going off campus and getting online as social media industry booms",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+     "date": "Sat, 05 Dec 2026 17:48:43 -0500"
+    },
+    {
+     "title": "What you need to know about new White House press secretary Mike Waltz",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+     "date": "Sat, 05 Dec 2026 17:01:00 -0500"
+    },
+    {
+     "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+     "date": "Sat, 05 Dec 2026 14:27:13 -0500"
+    },
+    {
+     "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+     "date": "Sat, 05 Dec 2026 13:25:34 -0500"
+    },
+    {
      "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
      "link": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
      "date": "Sat, 05 Dec 2026 09:22:41 -0500"
@@ -158,26 +178,6 @@
      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
      "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
      "date": "Sat, 05 Dec 2026 05:43:08 -0500"
-    },
-    {
-     "title": "What an expert in good neighboring wishes you'd do for the folks next door",
-     "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
-     "date": "Sat, 05 Dec 2026 05:02:00 -0500"
-    },
-    {
-     "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
-     "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
-     "date": "Sat, 05 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
-     "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-     "date": "Sat, 05 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
-     "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-     "date": "Sat, 05 Dec 2026 05:00:00 -0500"
     }
    ]
   },
@@ -185,89 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-     "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 17:15:37 +0000"
+     "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
+     "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 23:34:18 +0000"
     },
     {
-     "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-     "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 17:04:52 +0000"
+     "title": "How Google Maps is failing Palestinians",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 22:38:26 +0000"
     },
     {
-     "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
-     "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 17:00:39 +0000"
+     "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+     "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 22:16:18 +0000"
     },
     {
-     "title": "Armed men kill at least 30 in village attacks in central Nigeria",
-     "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 16:51:11 +0000"
+     "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+     "link": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 21:46:35 +0000"
     },
     {
-     "title": "Rare white lion cubs delight visitors at Pakistan zoo",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 16:35:31 +0000"
+     "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+     "link": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 21:44:31 +0000"
     },
     {
-     "title": "ICE officers shoot and critically injure Texas man",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 16:22:01 +0000"
+     "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 21:37:14 +0000"
     },
     {
-     "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 15:33:49 +0000"
+     "title": "Iran’s national identity in the face of the US-Israeli War",
+     "link": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 21:11:39 +0000"
     },
     {
-     "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-     "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 15:20:01 +0000"
-    }
-   ]
-  },
-  {
-   "name": "Nature",
-   "items": [
-    {
-     "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-     "link": "https://www.nature.com/articles/d41586-026-03994-0",
-     "date": ""
-    },
-    {
-     "title": "Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor",
-     "link": "https://www.nature.com/articles/s41586-026-11503-6",
-     "date": ""
-    },
-    {
-     "title": "What’s going on with AI and Internet encryption?",
-     "link": "https://www.nature.com/articles/d41586-026-03989-x",
-     "date": ""
-    },
-    {
-     "title": "A rare runaway pulsar hurtles away from home",
-     "link": "https://www.nature.com/articles/d41586-026-03915-1",
-     "date": ""
-    },
-    {
-     "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
-     "link": "https://www.nature.com/articles/d41586-026-03930-2",
-     "date": ""
-    },
-    {
-     "title": "Why AI alone can’t end language inequality in science",
-     "link": "https://www.nature.com/articles/d41586-026-03959-3",
-     "date": ""
-    },
-    {
-     "title": "What the world’s biggest AI research conference reveals about the future of the field",
-     "link": "https://www.nature.com/articles/d41586-026-02726-8",
-     "date": ""
-    },
-    {
-     "title": "‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?",
-     "link": "https://www.nature.com/articles/d41586-026-03759-9",
-     "date": ""
+     "title": "Man United fans block team bus, delaying Coventry match",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+     "date": "Sat, 05 Dec 2026 20:52:02 +0000"
     }
    ]
   }
