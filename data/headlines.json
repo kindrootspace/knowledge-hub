@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 00:05 UTC",
+ "updated": "2026-12-06 07:34 UTC",
  "sources": [
   {
    "name": "BBC News",
@@ -10,39 +10,39 @@
      "date": "Sat, 05 Dec 2026 21:48:29 GMT"
     },
     {
-     "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-     "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 12:57:42 GMT"
+     "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+     "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 02:39:16 GMT"
     },
     {
-     "title": "Watch: What we know about attack on Pakistan mine",
-     "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 22:59:01 GMT"
+     "title": "Idea to add BBC fee to streaming subscriptions is unfair, says Badenoch",
+     "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 07:24:48 GMT"
     },
     {
-     "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-     "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 20:56:26 GMT"
+     "title": "Chaos and confusion at the Man United game that almost didn't happen",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 22:58:35 GMT"
     },
     {
-     "title": "After the Burnham bounce, is this week the government's first wobble?",
-     "link": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 13:30:12 GMT"
+     "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+     "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 01:04:36 GMT"
     },
     {
-     "title": "Two men die in Channel crossing after girl's death",
-     "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 18:59:11 GMT"
+     "title": "Surfer dies in shark attack in eastern Australia",
+     "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 03:04:45 GMT"
     },
     {
-     "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
-     "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 01:00:02 GMT"
+     "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+     "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 06:08:17 GMT"
     },
     {
-     "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
-     "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 06:02:51 GMT"
+     "title": "I let an AI agent organise my life and it became weirdly protective of me",
+     "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 00:28:18 GMT"
     }
    ]
   },
@@ -50,14 +50,29 @@
    "name": "BBC Business",
    "items": [
     {
+     "title": "Do you need a back-up bank account? Why millions of people already have one",
+     "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 00:57:49 GMT"
+    },
+    {
+     "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+     "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 01:32:28 GMT"
+    },
+    {
+     "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 03:44:06 GMT"
+    },
+    {
      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
      "date": "Fri, 04 Dec 2026 21:14:42 GMT"
     },
     {
-     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 02:34:15 GMT"
+     "title": "State pension and child maintenance sites back online after cyber-attack",
+     "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 04 Dec 2026 19:29:18 GMT"
     },
     {
      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
@@ -73,21 +88,6 @@
      "title": "OECD upgrades UK growth outlook but says inflation risks remain",
      "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
      "date": "Fri, 04 Dec 2026 12:17:21 GMT"
-    },
-    {
-     "title": "Why people see totally different social media comments",
-     "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 00:14:54 GMT"
-    },
-    {
-     "title": "State pension and child maintenance sites back online after cyber-attack",
-     "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 19:29:18 GMT"
-    },
-    {
-     "title": "Chancellor confirms £1.2bn miners' pension cash move",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 20:51:29 GMT"
     }
    ]
   },
@@ -140,6 +140,11 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+     "date": "Sat, 05 Dec 2026 19:28:49 -0500"
+    },
+    {
      "title": "Young Nigerians going off campus and getting online as social media industry booms",
      "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
      "date": "Sat, 05 Dec 2026 17:48:43 -0500"
@@ -173,11 +178,6 @@
      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
      "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
      "date": "Sat, 05 Dec 2026 07:00:00 -0500"
-    },
-    {
-     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-     "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-     "date": "Sat, 05 Dec 2026 05:43:08 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
-     "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 23:34:18 +0000"
+     "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
+     "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 07:15:07 +0000"
     },
     {
-     "title": "How Google Maps is failing Palestinians",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 22:38:26 +0000"
+     "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+     "link": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 07:14:50 +0000"
     },
     {
-     "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-     "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 22:16:18 +0000"
+     "title": "Netanyahu’s embrace of the far right may bring his demise",
+     "link": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 07:00:36 +0000"
     },
     {
-     "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
-     "link": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 21:46:35 +0000"
+     "title": "Children in war zones cannot wait for another anniversary",
+     "link": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 06:51:17 +0000"
     },
     {
-     "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
-     "link": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 21:44:31 +0000"
+     "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+     "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 06:17:58 +0000"
     },
     {
-     "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 21:37:14 +0000"
+     "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 05:48:16 +0000"
     },
     {
-     "title": "Iran’s national identity in the face of the US-Israeli War",
-     "link": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 21:11:39 +0000"
+     "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+     "link": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 05:45:29 +0000"
     },
     {
-     "title": "Man United fans block team bus, delaying Coventry match",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
-     "date": "Sat, 05 Dec 2026 20:52:02 +0000"
+     "title": "Albanian prosecutors probe former defence minister for corruption",
+     "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
+     "date": "Sun, 06 Dec 2026 04:11:53 +0000"
     }
    ]
   }
