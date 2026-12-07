@@ -1,38 +1,33 @@
 {
- "updated": "2026-12-06 23:23 UTC",
+ "updated": "2026-12-07 08:13 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 18:46:09 GMT"
+     "title": "Hospital bosses given one month to draw up plans to end corridor care",
+     "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 07 Dec 2026 07:08:15 GMT"
     },
     {
-     "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-     "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 15:00:43 GMT"
+     "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+     "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 07 Dec 2026 01:32:32 GMT"
     },
     {
-     "title": "Business secretary warns against laws to slow AI development",
-     "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 14:43:37 GMT"
+     "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
+     "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 22:51:59 GMT"
     },
     {
-     "title": "Police probe part of Lucy Letby investigation",
-     "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 14:06:13 GMT"
+     "title": "Zelensky warns UK that Russia 'hates you'",
+     "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 07 Dec 2026 07:41:57 GMT"
     },
     {
-     "title": "Two men arrested after girl dies crossing Channel",
-     "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 13:48:30 GMT"
-    },
-    {
-     "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-     "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 16:45:33 GMT"
+     "title": "Why reading to kids can boost their life chances",
+     "link": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 07 Dec 2026 00:08:46 GMT"
     },
     {
      "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
@@ -40,9 +35,14 @@
      "date": "Sun, 06 Dec 2026 21:45:56 GMT"
     },
     {
-     "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-     "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 17:18:09 GMT"
+     "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+     "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 07 Dec 2026 01:20:04 GMT"
+    },
+    {
+     "title": "Stonehenge to hold weddings from 2027 - for £13k",
+     "link": "https://www.bbc.co.uk/news/articles/crwy40pn78y1o?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 07 Dec 2026 06:22:08 GMT"
     }
    ]
   },
@@ -50,14 +50,24 @@
    "name": "BBC Business",
    "items": [
     {
+     "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+     "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 07 Dec 2026 04:25:00 GMT"
+    },
+    {
+     "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+     "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 07 Dec 2026 00:05:38 GMT"
+    },
+    {
+     "title": "'You do you' - three ways to stop overspending in December",
+     "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 07 Dec 2026 07:51:33 GMT"
+    },
+    {
      "title": "Business secretary warns against laws to slow AI development",
      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
      "date": "Sun, 06 Dec 2026 14:43:37 GMT"
-    },
-    {
-     "title": "The powerful figures and detail behind Man City deception - over 958 pages",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 18:46:09 GMT"
     },
     {
      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
@@ -65,29 +75,19 @@
      "date": "Sun, 06 Dec 2026 01:04:36 GMT"
     },
     {
+     "title": "India wants to be a chip powerhouse. What's standing in its way?",
+     "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 07 Dec 2026 00:28:13 GMT"
+    },
+    {
+     "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+     "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 18:46:09 GMT"
+    },
+    {
      "title": "Do you need a back-up bank account? Why millions of people already have one",
      "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
      "date": "Sun, 06 Dec 2026 00:57:49 GMT"
-    },
-    {
-     "title": "Two British men freed after 18 years in Dubai prison",
-     "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 11:04:08 GMT"
-    },
-    {
-     "title": "Wall Street to launch all-night share trading",
-     "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 13:26:00 GMT"
-    },
-    {
-     "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-     "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 01:32:28 GMT"
-    },
-    {
-     "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-     "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 06 Dec 2026 12:58:27 GMT"
     }
    ]
   },
@@ -140,6 +140,11 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
+     "link": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit",
+     "date": "Mon, 07 Dec 2026 02:28:30 -0500"
+    },
+    {
      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
      "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
      "date": "Sun, 06 Dec 2026 15:46:57 -0500"
@@ -173,11 +178,6 @@
      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
      "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
      "date": "Sun, 06 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
-     "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-     "date": "Sun, 06 Dec 2026 05:00:00 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Qatar PM says Middle East security must come from within the region",
-     "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 22:19:56 +0000"
+     "title": "An Eisenkot-led Israeli gov’t offers little hope of change for Palestinians",
+     "link": "https://www.aljazeera.com/news/2026/12/7/an-eisenkot-israeli-govt-offers-little-hope-of-change-for-palestinians?traffic_source=rss",
+     "date": "Mon, 07 Dec 2026 07:47:59 +0000"
     },
     {
-     "title": "Qatar’s PM says ending violence against Palestinians is a priority",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 22:07:48 +0000"
+     "title": "Ben-Gvir accuses Eisenkot of joining with ‘terror supporters’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss",
+     "date": "Mon, 07 Dec 2026 07:26:23 +0000"
     },
     {
-     "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-     "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 21:19:03 +0000"
+     "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
+     "date": "Mon, 07 Dec 2026 07:09:40 +0000"
     },
     {
-     "title": "Five children killed as landslide buries family home in Ecuador",
-     "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 21:17:08 +0000"
+     "title": "Nipah virus alert issued in southern India amid new infections",
+     "link": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
+     "date": "Mon, 07 Dec 2026 07:06:04 +0000"
     },
     {
-     "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 21:14:16 +0000"
+     "title": "The Democrats have a chance to rebuild US higher education",
+     "link": "https://www.aljazeera.com/opinions/2026/12/7/the-democrats-have-a-chance-to-rebuild-us-higher-education?traffic_source=rss",
+     "date": "Mon, 07 Dec 2026 06:38:16 +0000"
     },
     {
-     "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-     "link": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 21:07:38 +0000"
+     "title": "A force cannot peacekeep in Gaza without a peace to keep",
+     "link": "https://www.aljazeera.com/opinions/2026/12/7/a-force-cannot-peacekeep-in-gaza-without-a-peace-to-keep?traffic_source=rss",
+     "date": "Mon, 07 Dec 2026 06:36:03 +0000"
     },
     {
-     "title": "Eisenkot announces new government in Israel",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 21:05:56 +0000"
+     "title": "Malaysia sends migrants back to war-torn Myanmar",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+     "date": "Mon, 07 Dec 2026 06:18:48 +0000"
     },
     {
-     "title": "How Myanmar was finally held accountable for genocide",
-     "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
-     "date": "Sun, 06 Dec 2026 20:25:29 +0000"
+     "title": "US admits F-16 shot down by ‘friendly fire’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
+     "date": "Mon, 07 Dec 2026 06:14:58 +0000"
     }
    ]
   },
