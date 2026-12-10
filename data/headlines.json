@@ -1,54 +1,69 @@
 {
- "updated": "2026-12-09 20:59 UTC",
+ "updated": "2026-12-10 09:38 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-     "link": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 20:02:32 GMT"
+     "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+     "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 10 Dec 2026 09:30:17 GMT"
     },
     {
-     "title": "Andrew Tate charged in UK with sexual activity with a child",
-     "link": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 17:20:29 GMT"
+     "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+     "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 10 Dec 2026 00:31:09 GMT"
     },
     {
-     "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-     "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 19:25:51 GMT"
+     "title": "Why this super El Niño is raising new questions about our changing climate",
+     "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 10 Dec 2026 00:27:23 GMT"
     },
     {
-     "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-     "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 19:05:08 GMT"
+     "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+     "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 10 Dec 2026 05:49:20 GMT"
     },
     {
-     "title": "Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'",
+     "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
+     "link": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 09 Dec 2026 21:52:36 GMT"
+    },
+    {
+     "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
+     "link": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 10 Dec 2026 00:54:07 GMT"
+    },
+    {
+     "title": "Robert Pattinson on playing Bond: 'It doesn't feel real yet'",
      "link": "https://www.bbc.co.uk/news/videos/c98r78z3dx3po?at_medium=RSS&at_campaign=rss",
      "date": "Wed, 09 Dec 2026 19:21:53 GMT"
     },
     {
-     "title": "Diana's 'revenge dress' sells for $5.8m at New York auction",
-     "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 19:29:10 GMT"
-    },
-    {
-     "title": "National Insurance numbers stolen in Hargreaves Lansdown cyber-attack",
-     "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 19:19:54 GMT"
-    },
-    {
-     "title": "Boy, 4, found dead in pond named by police",
-     "link": "https://www.bbc.co.uk/news/articles/cwzd92eprdr7o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 18:28:27 GMT"
+     "title": "GCHQ reveals code-cracking challenge in this year's Christmas card",
+     "link": "https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 10 Dec 2026 01:33:05 GMT"
     }
    ]
   },
   {
    "name": "BBC Business",
    "items": [
+    {
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 10 Dec 2026 03:59:52 GMT"
+    },
+    {
+     "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+     "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 10 Dec 2026 08:18:07 GMT"
+    },
+    {
+     "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+     "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 09 Dec 2026 21:02:37 GMT"
+    },
     {
      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
      "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
@@ -60,40 +75,40 @@
      "date": "Wed, 09 Dec 2026 19:19:54 GMT"
     },
     {
-     "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-     "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 17:45:48 GMT"
+     "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+     "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 10 Dec 2026 00:00:10 GMT"
     },
     {
-     "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-     "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 20:30:14 GMT"
-    },
-    {
-     "title": "A resurgence for the soap that grows on trees",
-     "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 00:00:08 GMT"
+     "title": "Chinese graduates are paying to secure office jobs - only to find it's not what they signed up for",
+     "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 09 Dec 2026 23:05:22 GMT"
     },
     {
      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
      "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 19:28:25 GMT"
-    },
-    {
-     "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-     "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 13:08:04 GMT"
-    },
-    {
-     "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-     "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 09 Dec 2026 14:44:10 GMT"
+     "date": "Wed, 09 Dec 2026 21:05:59 GMT"
     }
    ]
   },
   {
    "name": "Guardian World",
    "items": [
+    {
+     "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+     "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+     "date": "Thu, 10 Dec 2026 06:00:20 GMT"
+    },
+    {
+     "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+     "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+     "date": "Thu, 10 Dec 2026 06:00:20 GMT"
+    },
+    {
+     "title": "Meet the toktokkie, the fog-basking beetle teaching researchers to harvest water",
+     "link": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+     "date": "Thu, 10 Dec 2026 06:00:19 GMT"
+    },
     {
      "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
      "link": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
@@ -105,40 +120,40 @@
      "date": "Wed, 09 Dec 2026 11:00:38 GMT"
     },
     {
-     "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
-     "link": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
-     "date": "Wed, 09 Dec 2026 11:00:37 GMT"
+     "title": "Colombia president says his helicopter targeted in drone attack",
+     "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+     "date": "Wed, 09 Dec 2026 23:29:12 GMT"
     },
     {
-     "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
-     "link": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
-     "date": "Wed, 09 Dec 2026 06:00:03 GMT"
-    },
-    {
-     "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
-     "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-     "date": "Tue, 08 Dec 2026 12:40:52 GMT"
+     "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+     "link": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+     "date": "Wed, 09 Dec 2026 22:21:04 GMT"
     },
     {
      "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
      "link": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
      "date": "Wed, 09 Dec 2026 19:04:07 GMT"
-    },
-    {
-     "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
-     "link": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
-     "date": "Wed, 09 Dec 2026 05:03:03 GMT"
-    },
-    {
-     "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-     "link": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-     "date": "Wed, 09 Dec 2026 00:37:21 GMT"
     }
    ]
   },
   {
    "name": "NPR",
    "items": [
+    {
+     "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
+     "link": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
+     "date": "Thu, 10 Dec 2026 02:13:14 -0500"
+    },
+    {
+     "title": "House passes bill that would ban lawmakers from buying stocks",
+     "link": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+     "date": "Wed, 09 Dec 2026 21:07:07 -0500"
+    },
+    {
+     "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+     "link": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+     "date": "Wed, 09 Dec 2026 18:47:39 -0500"
+    },
     {
      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
      "link": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
@@ -163,21 +178,6 @@
      "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
      "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
      "date": "Wed, 09 Dec 2026 07:10:33 -0500"
-    },
-    {
-     "title": "The best games of 2026, picked by NPR's staff",
-     "link": "https://www.npr.org/2026/12/09/nx-s1-6047514/best-games-2026-npr-gta-zelda",
-     "date": "Wed, 09 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "Syrians celebrate the anniversary of the fall of a dictator",
-     "link": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-     "date": "Wed, 09 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "Are you shopping for ACA health insurance? Tell us about your experience",
-     "link": "https://www.npr.org/2026/12/09/g-s1-157512/aca-health-insurance-callout-27",
-     "date": "Wed, 09 Dec 2026 05:00:00 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "US House passes stopgap funding bill as government shutdown looms",
-     "link": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss",
-     "date": "Wed, 09 Dec 2026 20:02:41 +0000"
+     "title": "Women footballers want better tournament pay, conditions: FIFPRO",
+     "link": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
+     "date": "Thu, 10 Dec 2026 08:22:24 +0000"
     },
     {
-     "title": "Nipah virus outbreak kills five people in southern India",
-     "link": "https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss",
-     "date": "Wed, 09 Dec 2026 19:48:54 +0000"
+     "title": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
+     "link": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
+     "date": "Thu, 10 Dec 2026 08:05:01 +0000"
     },
     {
-     "title": "‘We haven’t lost our compass’: A Palestinian remembers the first Intifada",
-     "link": "https://www.aljazeera.com/features/2026/12/9/we-havent-lost-our-compass-yet-a-palestinian-remembers-the-first-intifada?traffic_source=rss",
-     "date": "Wed, 09 Dec 2026 19:40:20 +0000"
+     "title": "Eisenkot’s minority government set for confidence vote",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
+     "date": "Thu, 10 Dec 2026 08:04:55 +0000"
     },
     {
-     "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss",
-     "date": "Wed, 09 Dec 2026 19:33:19 +0000"
+     "title": "Storms claim more victims as they batter Gaza’s displaced population",
+     "link": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
+     "date": "Thu, 10 Dec 2026 07:25:54 +0000"
     },
     {
-     "title": "Israel may strip Smotrich’s West Bank settlement powers; what’s next?",
-     "link": "https://www.aljazeera.com/news/2026/12/9/israel-may-strip-smotrichs-west-bank-settlement-powers-whats-next?traffic_source=rss",
-     "date": "Wed, 09 Dec 2026 19:28:05 +0000"
+     "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
+     "date": "Thu, 10 Dec 2026 07:06:52 +0000"
     },
     {
-     "title": "US Federal Reserve raises interest rates in final meeting of the year",
-     "link": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
-     "date": "Wed, 09 Dec 2026 19:07:51 +0000"
+     "title": "When Israeli raids in occupied West Bank homes kill",
+     "link": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
+     "date": "Thu, 10 Dec 2026 06:52:41 +0000"
     },
     {
-     "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
-     "link": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
-     "date": "Wed, 09 Dec 2026 18:52:51 +0000"
+     "title": "Cyberattacks against Australia’s retailers expand",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
+     "date": "Thu, 10 Dec 2026 06:50:32 +0000"
     },
     {
-     "title": "Why has the far-right won power in Germany?",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
-     "date": "Wed, 09 Dec 2026 18:48:59 +0000"
+     "title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
+     "link": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
+     "date": "Thu, 10 Dec 2026 06:39:53 +0000"
     }
    ]
   },
