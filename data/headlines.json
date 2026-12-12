@@ -1,54 +1,64 @@
 {
- "updated": "2026-12-11 20:54 UTC",
+ "updated": "2026-12-12 11:07 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-     "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 18:47:24 GMT"
+     "title": "Moment blast rips through Serbia explosives factory",
+     "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 09:30:13 GMT"
     },
     {
-     "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-     "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 16:43:48 GMT"
+     "title": "Burnham insists 10-year-plan will show he can face up to decisions",
+     "link": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 06:00:06 GMT"
     },
     {
-     "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-     "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 17:19:25 GMT"
+     "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+     "link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 06:21:30 GMT"
     },
     {
-     "title": "Who is 'ethical hacker' behind apparent passport details leak?",
-     "link": "https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 18:21:46 GMT"
+     "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+     "link": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 00:11:39 GMT"
     },
     {
-     "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-     "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 19:32:10 GMT"
+     "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
+     "link": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 10:08:37 GMT"
     },
     {
-     "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
-     "link": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 13:18:53 GMT"
+     "title": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
+     "link": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 01:03:27 GMT"
     },
     {
-     "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-     "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 15:11:21 GMT"
+     "title": "A psychiatrist who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+     "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 00:32:35 GMT"
     },
     {
-     "title": "No decision has been made on BBC funding yet, says Burnham",
-     "link": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 18:06:30 GMT"
+     "title": "I tried to lower my biological age by 10 years in 10 weeks - here's how",
+     "link": "https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 02:03:00 GMT"
     }
    ]
   },
   {
    "name": "BBC Business",
    "items": [
+    {
+     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 07:37:42 GMT"
+    },
+    {
+     "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+     "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 11 Dec 2026 21:49:15 GMT"
+    },
     {
      "title": "UK economy stalls in October but overall growth robust",
      "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
@@ -58,16 +68,6 @@
      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
      "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
      "date": "Fri, 11 Dec 2026 13:47:05 GMT"
-    },
-    {
-     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-     "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 13:53:36 GMT"
-    },
-    {
-     "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 11:15:53 GMT"
     },
     {
      "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
@@ -80,14 +80,14 @@
      "date": "Fri, 11 Dec 2026 00:02:31 GMT"
     },
     {
-     "title": "NHS contract with Palantir to cost three times original estimate",
-     "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 13:44:53 GMT"
+     "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+     "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 11 Dec 2026 13:53:36 GMT"
     },
     {
-     "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-     "link": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 01:34:21 GMT"
+     "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 11 Dec 2026 11:15:53 GMT"
     }
    ]
   },
@@ -110,13 +110,13 @@
      "date": "Thu, 10 Dec 2026 12:00:27 GMT"
     },
     {
-     "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-     "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+     "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+     "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
      "date": "Thu, 10 Dec 2026 06:00:20 GMT"
     },
     {
-     "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-     "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+     "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+     "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
      "date": "Thu, 10 Dec 2026 06:00:20 GMT"
     },
     {
@@ -140,44 +140,44 @@
    "name": "NPR",
    "items": [
     {
+     "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+     "link": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+     "date": "Sat, 12 Dec 2026 05:00:00 -0500"
+    },
+    {
+     "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+     "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+     "date": "Sat, 12 Dec 2026 05:00:00 -0500"
+    },
+    {
+     "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+     "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+     "date": "Sat, 12 Dec 2026 04:18:01 -0500"
+    },
+    {
+     "title": "What we know about the Milwaukee Islamic center shooting",
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+     "date": "Fri, 11 Dec 2026 17:58:23 -0500"
+    },
+    {
+     "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+     "date": "Fri, 11 Dec 2026 17:58:14 -0500"
+    },
+    {
+     "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+     "date": "Fri, 11 Dec 2026 17:05:31 -0500"
+    },
+    {
+     "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+     "date": "Fri, 11 Dec 2026 15:51:10 -0500"
+    },
+    {
      "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
      "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
      "date": "Fri, 11 Dec 2026 14:02:25 -0500"
-    },
-    {
-     "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
-     "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
-     "date": "Fri, 11 Dec 2026 13:26:52 -0500"
-    },
-    {
-     "title": "Public Square: How a story about an election became a series about community",
-     "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
-     "date": "Fri, 11 Dec 2026 12:55:20 -0500"
-    },
-    {
-     "title": "Indonesia elects new vice president as authorities probe alleged plot",
-     "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-     "date": "Fri, 11 Dec 2026 08:55:39 -0500"
-    },
-    {
-     "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
-     "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-     "date": "Fri, 11 Dec 2026 07:14:30 -0500"
-    },
-    {
-     "title": "Will this law lower your electricity bill?",
-     "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-     "date": "Fri, 11 Dec 2026 07:00:00 -0500"
-    },
-    {
-     "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
-     "link": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
-     "date": "Fri, 11 Dec 2026 06:39:40 -0500"
-    },
-    {
-     "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
-     "link": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
-     "date": "Fri, 11 Dec 2026 05:01:00 -0500"
     }
    ]
   },
@@ -185,50 +185,55 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-     "link": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
-     "date": "Fri, 11 Dec 2026 20:36:31 +0000"
+     "title": "David Alston, victim in US’s Milwaukee shooting, remembered as ‘true hero’",
+     "link": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
+     "date": "Sat, 12 Dec 2026 10:42:58 +0000"
     },
     {
-     "title": "Police responding to reported shooting at Milwaukee Islamic centre",
-     "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-     "date": "Fri, 11 Dec 2026 20:32:00 +0000"
+     "title": "Milwaukee mosque shooting: Did right-wing rhetoric drive hate?",
+     "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate?traffic_source=rss",
+     "date": "Sat, 12 Dec 2026 10:40:43 +0000"
     },
     {
-     "title": "Can Gadi Eisenkot deliver political change in Israel?",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
-     "date": "Fri, 11 Dec 2026 20:31:19 +0000"
+     "title": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+     "link": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+     "date": "Sat, 12 Dec 2026 10:02:37 +0000"
     },
     {
-     "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
-     "link": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
-     "date": "Fri, 11 Dec 2026 20:23:05 +0000"
+     "title": "Haitians flee Carrefour, criticise gov’t anti-gang efforts",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/haitians-flee-carrefour-criticise-govt-anti-gang-efforts?traffic_source=rss",
+     "date": "Sat, 12 Dec 2026 09:24:17 +0000"
     },
     {
-     "title": "Firefighters battle truck blaze amid high winds in Arkansas",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/firefighters-battle-truck-blaze-amid-high-winds-in-arkansas?traffic_source=rss",
-     "date": "Fri, 11 Dec 2026 20:10:15 +0000"
+     "title": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
+     "link": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss",
+     "date": "Sat, 12 Dec 2026 09:18:58 +0000"
     },
     {
-     "title": "Qatar coach Lopetegui falls before Asian Cup with Martinez lined up",
-     "link": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss",
-     "date": "Fri, 11 Dec 2026 20:06:26 +0000"
+     "title": "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
+     "link": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city?traffic_source=rss",
+     "date": "Sat, 12 Dec 2026 09:13:31 +0000"
     },
     {
-     "title": "Tyson Fury vs Anthony Joshua LIVE: Heavyweight boxing fight",
-     "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
-     "date": "Fri, 11 Dec 2026 20:01:36 +0000"
+     "title": "India: When comedy is no laughing matter",
+     "link": "https://www.aljazeera.com/video/101-east/2026/12/12/india-when-comedy-is-no-laughing-matter?traffic_source=rss",
+     "date": "Sat, 12 Dec 2026 08:51:23 +0000"
     },
     {
-     "title": "Manchester City vs Chelsea: Premier League – teams, prediction, lineups",
-     "link": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups?traffic_source=rss",
-     "date": "Fri, 11 Dec 2026 19:49:18 +0000"
+     "title": "Large blasts in explosives factory near Belgrade",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
+     "date": "Sat, 12 Dec 2026 08:38:21 +0000"
     }
    ]
   },
   {
    "name": "Nature",
    "items": [
+    {
+     "title": "US lawmakers block controversial White House science overhaul",
+     "link": "https://www.nature.com/articles/d41586-026-04068-x",
+     "date": ""
+    },
     {
      "title": "Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide",
      "link": "https://www.nature.com/articles/s41586-026-11528-x",
@@ -262,11 +267,6 @@
     {
      "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
      "link": "https://www.nature.com/articles/d41586-026-04061-4",
-     "date": ""
-    },
-    {
-     "title": "Tracking microplastics in wild ecosystems",
-     "link": "https://www.nature.com/articles/d41586-026-03691-y",
      "date": ""
     }
    ]
