@@ -1,9 +1,14 @@
 {
- "updated": "2026-12-16 21:44 UTC",
+ "updated": "2026-12-17 02:26 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
+    {
+     "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+     "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 16 Dec 2026 22:31:12 GMT"
+    },
     {
      "title": "New BBC licence fee plan for every household set out by culture secretary",
      "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
@@ -15,34 +20,29 @@
      "date": "Wed, 16 Dec 2026 16:00:47 GMT"
     },
     {
-     "title": "Man who plotted terror attacks jailed for 20 years",
-     "link": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 18:44:57 GMT"
+     "title": "2026 will be warmest year ever for UK, Met Office says",
+     "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 00:51:09 GMT"
     },
     {
-     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-     "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 20:46:34 GMT"
+     "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+     "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 00:59:09 GMT"
     },
     {
-     "title": "'Fear of race riots' led to grooming gang failings, ex-detective tells inquiry",
-     "link": "https://www.bbc.co.uk/news/articles/cm782p85ew04o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 20:24:22 GMT"
+     "title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
+     "link": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 01:02:16 GMT"
     },
     {
-     "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
-     "link": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 15:33:19 GMT"
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+     "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 00:18:13 GMT"
     },
     {
-     "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
-     "link": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 19:41:08 GMT"
-    },
-    {
-     "title": "Travelodge criticised for ending bookings for rough sleepers",
-     "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 14:12:01 GMT"
+     "title": "Miscarriage of justice victims deserve payouts for failings, report urges",
+     "link": "https://www.bbc.co.uk/news/articles/ck868z8017p6o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 01:09:39 GMT"
     }
    ]
   },
@@ -50,14 +50,34 @@
    "name": "BBC Business",
    "items": [
     {
+     "title": "Interest rate vote on knife-edge ahead of decision",
+     "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 00:07:29 GMT"
+    },
+    {
+     "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+     "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 16 Dec 2026 22:31:12 GMT"
+    },
+    {
+     "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+     "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 00:10:30 GMT"
+    },
+    {
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+     "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 00:18:13 GMT"
+    },
+    {
+     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 16 Dec 2026 21:15:58 GMT"
+    },
+    {
      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
      "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
      "date": "Wed, 16 Dec 2026 09:11:30 GMT"
-    },
-    {
-     "title": "What is happening to UK prices?",
-     "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 12:28:25 GMT"
     },
     {
      "title": "New BBC licence fee plan for every household set out by culture secretary",
@@ -65,29 +85,9 @@
      "date": "Wed, 16 Dec 2026 21:27:42 GMT"
     },
     {
-     "title": "Travelodge criticised for ending bookings for rough sleepers",
-     "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 14:12:01 GMT"
-    },
-    {
-     "title": "Two arrested in fraud investigation at Evri",
-     "link": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 16:53:13 GMT"
-    },
-    {
-     "title": "Will the Nvidia scandal help rival chip makers?",
-     "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-     "date": "Tue, 15 Dec 2026 00:03:13 GMT"
-    },
-    {
      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 19:05:16 GMT"
-    },
-    {
-     "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-     "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 14:30:12 GMT"
+     "date": "Thu, 17 Dec 2026 01:19:32 GMT"
     }
    ]
   },
@@ -140,6 +140,31 @@
    "name": "NPR",
    "items": [
     {
+     "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+     "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+     "date": "Wed, 16 Dec 2026 17:57:06 -0500"
+    },
+    {
+     "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+     "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+     "date": "Wed, 16 Dec 2026 17:52:15 -0500"
+    },
+    {
+     "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
+     "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
+     "date": "Wed, 16 Dec 2026 17:38:59 -0500"
+    },
+    {
+     "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+     "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+     "date": "Wed, 16 Dec 2026 17:01:42 -0500"
+    },
+    {
+     "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+     "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+     "date": "Wed, 16 Dec 2026 16:52:47 -0500"
+    },
+    {
      "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
      "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
      "date": "Wed, 16 Dec 2026 15:51:51 -0500"
@@ -153,31 +178,6 @@
      "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
      "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
      "date": "Wed, 16 Dec 2026 11:45:02 -0500"
-    },
-    {
-     "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-     "date": "Wed, 16 Dec 2026 11:32:04 -0500"
-    },
-    {
-     "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-     "date": "Wed, 16 Dec 2026 08:58:16 -0500"
-    },
-    {
-     "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
-     "date": "Wed, 16 Dec 2026 08:00:03 -0500"
-    },
-    {
-     "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
-     "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-     "date": "Wed, 16 Dec 2026 07:21:39 -0500"
-    },
-    {
-     "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-     "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-     "date": "Wed, 16 Dec 2026 06:00:00 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-     "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-     "date": "Wed, 16 Dec 2026 21:04:10 +0000"
+     "title": "Security Council fails to break deadlock over next UN secretary-general",
+     "link": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 01:48:50 +0000"
     },
     {
-     "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-     "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
-     "date": "Wed, 16 Dec 2026 20:59:38 +0000"
+     "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
+     "link": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 01:24:52 +0000"
     },
     {
-     "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-     "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
-     "date": "Wed, 16 Dec 2026 20:50:26 +0000"
+     "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+     "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 01:02:48 +0000"
     },
     {
-     "title": "Alaska says no criminality in same-name US Senate race investigation",
-     "link": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
-     "date": "Wed, 16 Dec 2026 20:35:55 +0000"
+     "title": "Israeli attack on UN troops raises questions over Syria mission",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 00:24:27 +0000"
     },
     {
-     "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-     "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-     "date": "Wed, 16 Dec 2026 20:08:52 +0000"
+     "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+     "link": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 00:24:05 +0000"
     },
     {
-     "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-     "link": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
-     "date": "Wed, 16 Dec 2026 20:04:59 +0000"
+     "title": "Outrage after Israeli strike on UN facility in Syria kills four",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 00:21:08 +0000"
     },
     {
-     "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
-     "link": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist?traffic_source=rss",
-     "date": "Wed, 16 Dec 2026 19:53:55 +0000"
+     "title": "Another miserable night in Gaza",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 00:07:52 +0000"
     },
     {
-     "title": "New York AG probes Nvidia board on CEO’s affair",
-     "link": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-     "date": "Wed, 16 Dec 2026 19:24:52 +0000"
+     "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 00:00:00 +0000"
     }
    ]
   },
