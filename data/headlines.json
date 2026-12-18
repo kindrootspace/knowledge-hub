@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 21:14 UTC",
+ "updated": "2026-12-18 00:40 UTC",
  "sources": [
   {
    "name": "BBC News",
@@ -15,6 +15,11 @@
      "date": "Thu, 17 Dec 2026 14:24:29 GMT"
     },
     {
+     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+     "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 23:57:19 GMT"
+    },
+    {
      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 17 Dec 2026 18:26:09 GMT"
@@ -25,24 +30,19 @@
      "date": "Thu, 17 Dec 2026 18:28:09 GMT"
     },
     {
+     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 00:32:48 GMT"
+    },
+    {
+     "title": "Why some cyclists run red lights - and what could stop them",
+     "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 00:01:55 GMT"
+    },
+    {
      "title": "Medical experts submit new report to challenge Letby appeal evidence",
      "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 17 Dec 2026 15:52:53 GMT"
-    },
-    {
-     "title": "Flu warning ahead of Christmas parties",
-     "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 13:38:04 GMT"
-    },
-    {
-     "title": "Five countries first to receive cash from UN loss and damage climate fund",
-     "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 16:38:34 GMT"
-    },
-    {
-     "title": "Fiona Harvey denies antisemitic harassment of lawyer",
-     "link": "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 17:21:41 GMT"
     }
    ]
   },
@@ -50,9 +50,34 @@
    "name": "BBC Business",
    "items": [
     {
+     "title": "Why some cyclists run red lights - and what could stop them",
+     "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 00:01:55 GMT"
+    },
+    {
+     "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+     "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 20:47:12 GMT"
+    },
+    {
+     "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+     "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 17:26:57 GMT"
+    },
+    {
      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 17 Dec 2026 15:34:08 GMT"
+    },
+    {
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 23:22:33 GMT"
+    },
+    {
+     "title": "Amazon versus Walmart – the race for faster delivery",
+     "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 00:02:50 GMT"
     },
     {
      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
@@ -60,40 +85,20 @@
      "date": "Thu, 17 Dec 2026 14:04:59 GMT"
     },
     {
-     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 19:29:17 GMT"
-    },
-    {
-     "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-     "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 12:02:26 GMT"
-    },
-    {
      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
      "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 17 Dec 2026 14:03:48 GMT"
-    },
-    {
-     "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-     "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 13:43:08 GMT"
-    },
-    {
-     "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-     "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 16:30:26 GMT"
-    },
-    {
-     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-     "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 00:18:13 GMT"
     }
    ]
   },
   {
    "name": "Guardian World",
    "items": [
+    {
+     "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+     "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+     "date": "Thu, 17 Dec 2026 21:58:47 GMT"
+    },
     {
      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
      "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
@@ -115,11 +120,6 @@
      "date": "Mon, 14 Dec 2026 22:54:23 GMT"
     },
     {
-     "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-     "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-     "date": "Mon, 14 Dec 2026 13:33:39 GMT"
-    },
-    {
      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
      "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
      "date": "Thu, 17 Dec 2026 19:21:42 GMT"
@@ -139,6 +139,11 @@
   {
    "name": "NPR",
    "items": [
+    {
+     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+     "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+     "date": "Thu, 17 Dec 2026 17:09:22 -0500"
+    },
     {
      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
      "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
@@ -173,11 +178,6 @@
      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
      "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
      "date": "Thu, 17 Dec 2026 05:22:33 -0500"
-    },
-    {
-     "title": "'Walking soccer' keeps athletes on the field into old age",
-     "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-     "date": "Thu, 17 Dec 2026 05:06:00 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
-     "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 20:44:18 +0000"
+     "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+     "link": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 00:21:30 +0000"
     },
     {
-     "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-     "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 20:39:15 +0000"
+     "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+     "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 00:07:56 +0000"
     },
     {
-     "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-     "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 20:27:04 +0000"
+     "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 00:00:00 +0000"
     },
     {
-     "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-     "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 20:26:51 +0000"
+     "title": "New climate fund approves first tranche of $84m for five countries",
+     "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 23:59:52 +0000"
     },
     {
-     "title": "India and the EU sign landmark free trade agreement",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 20:26:51 +0000"
+     "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+     "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 23:28:08 +0000"
     },
     {
-     "title": "Dune 3: Why Hollywood embraces Islamic culture but erases its roots",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_with-music-dnrexp-261216-is_dune_orientalist-171226?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 20:22:32 +0000"
+     "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 22:40:03 +0000"
     },
     {
-     "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-     "link": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 20:21:47 +0000"
+     "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 22:31:11 +0000"
     },
     {
-     "title": "Iranian FM visits western Africa to build trade and security relations",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 20:20:31 +0000"
+     "title": "Trump blasts Congress for overriding his Epstein files bill",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
+     "date": "Thu, 17 Dec 2026 22:16:29 +0000"
     }
    ]
   },
