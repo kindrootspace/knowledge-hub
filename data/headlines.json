@@ -1,28 +1,38 @@
 {
- "updated": "2026-12-18 00:40 UTC",
+ "updated": "2026-12-18 06:36 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-     "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 20:47:12 GMT"
+     "title": "'Consensual' path to reforming House of Lords exists, PM tells BBC",
+     "link": "https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 06:23:33 GMT"
     },
     {
-     "title": "What's in the prime minister's plan?",
-     "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 14:24:29 GMT"
+     "title": "'Judge me on the cost of living' says Burnham",
+     "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 06:00:23 GMT"
     },
     {
-     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+     "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 23:57:19 GMT"
+     "date": "Fri, 18 Dec 2026 05:44:39 GMT"
     },
     {
-     "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+     "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 18:26:09 GMT"
+     "date": "Fri, 18 Dec 2026 02:38:57 GMT"
+    },
+    {
+     "title": "Drivers risking lives for online views at illegal street races and car meets, police warn",
+     "link": "https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 06:04:01 GMT"
+    },
+    {
+     "title": "'Chaos phase of cyber security is here': How one AI tool is supercharging hacking",
+     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 00:32:48 GMT"
     },
     {
      "title": "How MI5 stopped an Iran 'assassination' plot in London",
@@ -30,19 +40,9 @@
      "date": "Thu, 17 Dec 2026 18:28:09 GMT"
     },
     {
-     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 00:32:48 GMT"
-    },
-    {
-     "title": "Why some cyclists run red lights - and what could stop them",
-     "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 00:01:55 GMT"
-    },
-    {
-     "title": "Medical experts submit new report to challenge Letby appeal evidence",
-     "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 15:52:53 GMT"
+     "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+     "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 03:13:59 GMT"
     }
    ]
   },
@@ -65,6 +65,11 @@
      "date": "Thu, 17 Dec 2026 17:26:57 GMT"
     },
     {
+     "title": "Crypto thefts soar past $9bn to new high, researchers say",
+     "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 02:13:28 GMT"
+    },
+    {
      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
      "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 17 Dec 2026 15:34:08 GMT"
@@ -83,11 +88,6 @@
      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
      "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 17 Dec 2026 14:04:59 GMT"
-    },
-    {
-     "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-     "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 14:03:48 GMT"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
-     "link": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 00:21:30 +0000"
+     "title": "FIFA confirms Netflix wins US broadcasting rights for 2030, 2034 World Cups",
+     "link": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 06:07:13 +0000"
     },
     {
-     "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-     "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 00:07:56 +0000"
+     "title": "JD Vance is wrong about the NHS",
+     "link": "https://www.aljazeera.com/opinions/2026/12/18/jd-vance-is-wrong-about-the-nhs?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 06:05:51 +0000"
     },
     {
-     "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 00:00:00 +0000"
+     "title": "Beyond the journey: Why migrants matter for MENA’s development",
+     "link": "https://www.aljazeera.com/opinions/2026/12/18/beyond-the-journey-why-migrants-matter-for-menas-development?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 06:04:55 +0000"
     },
     {
-     "title": "New climate fund approves first tranche of $84m for five countries",
-     "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 23:59:52 +0000"
+     "title": "Can AI Break the Locks Protecting Your Data?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 05:57:59 +0000"
     },
     {
-     "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-     "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 23:28:08 +0000"
+     "title": "How much can a stadium change in 50 years?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 05:49:56 +0000"
     },
     {
-     "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 22:40:03 +0000"
+     "title": "Hundreds left homeless by deadly flooding in Tanzania’s Dar es Salaam",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 05:37:03 +0000"
     },
     {
-     "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 22:31:11 +0000"
+     "title": "Europe’s far-right movements are gaining power. Can they work together?",
+     "link": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 05:06:11 +0000"
     },
     {
-     "title": "Trump blasts Congress for overriding his Epstein files bill",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-trump-reacts-congress-overrides-epstein-files-veto?traffic_source=rss",
-     "date": "Thu, 17 Dec 2026 22:16:29 +0000"
+     "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+     "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 04:54:09 +0000"
     }
    ]
   },
