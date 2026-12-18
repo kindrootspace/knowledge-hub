@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 18:55 UTC",
+ "updated": "2026-12-18 22:48 UTC",
  "sources": [
   {
    "name": "BBC News",
@@ -17,17 +17,17 @@
     {
      "title": "Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
      "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 16:29:25 GMT"
+     "date": "Fri, 18 Dec 2026 20:19:17 GMT"
     },
     {
-     "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
-     "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 02:38:57 GMT"
+     "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
+     "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 21:12:38 GMT"
     },
     {
-     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 18:22:59 GMT"
+     "title": "Government publishes data on foreign national convictions after legal challenge",
+     "link": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 19:55:04 GMT"
     },
     {
      "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
@@ -35,14 +35,14 @@
      "date": "Fri, 18 Dec 2026 12:28:24 GMT"
     },
     {
-     "title": "Glasgow Carnival evacuated after people injured on ride",
-     "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 17:49:49 GMT"
+     "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+     "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 19:55:02 GMT"
     },
     {
-     "title": "Afghan men jailed for train sex attack on girl, 14",
-     "link": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 18:04:32 GMT"
+     "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
+     "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 02:38:57 GMT"
     }
    ]
   },
@@ -95,6 +95,11 @@
    "name": "Guardian World",
    "items": [
     {
+     "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+     "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+     "date": "Fri, 18 Dec 2026 20:06:26 GMT"
+    },
+    {
      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
      "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
      "date": "Thu, 17 Dec 2026 21:58:47 GMT"
@@ -115,24 +120,19 @@
      "date": "Tue, 15 Dec 2026 05:00:12 GMT"
     },
     {
-     "title": "Morocco appoints first ambassador to Israel to deepen ties",
-     "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-     "date": "Mon, 14 Dec 2026 22:54:23 GMT"
+     "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+     "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+     "date": "Fri, 18 Dec 2026 20:48:02 GMT"
+    },
+    {
+     "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+     "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+     "date": "Fri, 18 Dec 2026 19:23:13 GMT"
     },
     {
      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
      "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
      "date": "Fri, 18 Dec 2026 17:18:16 GMT"
-    },
-    {
-     "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-     "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-     "date": "Thu, 17 Dec 2026 19:21:42 GMT"
-    },
-    {
-     "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-     "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-     "date": "Thu, 17 Dec 2026 17:52:54 GMT"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-     "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 18:23:18 +0000"
+     "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+     "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 22:43:57 +0000"
     },
     {
-     "title": "US farm bill passes Senate, heads to Trump for signature",
-     "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 17:58:07 +0000"
+     "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+     "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 22:21:51 +0000"
     },
     {
-     "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 17:38:45 +0000"
+     "title": "US government to extend Trump tariff refunds to small importers",
+     "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 22:14:40 +0000"
     },
     {
-     "title": "Belgian forgery investigators seize thousands of artworks",
-     "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 17:04:16 +0000"
+     "title": "China launches new remote sensing satellite",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 22:02:14 +0000"
     },
     {
-     "title": "Shootout in Glenville: Uncovered",
-     "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 17:00:00 +0000"
+     "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+     "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 21:38:49 +0000"
     },
     {
-     "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 16:35:11 +0000"
+     "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 21:34:12 +0000"
     },
     {
-     "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-     "link": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 16:34:30 +0000"
+     "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+     "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 21:29:35 +0000"
     },
     {
-     "title": "Russian strike sets wooden Ukrainian church ablaze",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 16:17:39 +0000"
+     "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+     "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 20:53:31 +0000"
     }
    ]
   },
@@ -250,6 +250,11 @@
      "date": ""
     },
     {
+     "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+     "link": "https://www.nature.com/articles/d41586-026-04162-0",
+     "date": ""
+    },
+    {
      "title": "The nostalgia trap",
      "link": "https://www.nature.com/articles/d41586-026-04091-y",
      "date": ""
@@ -262,11 +267,6 @@
     {
      "title": "Developing your grant-proposal playbook",
      "link": "https://www.nature.com/articles/d41586-026-03778-6",
-     "date": ""
-    },
-    {
-     "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
-     "link": "https://www.nature.com/articles/d41586-026-03912-4",
      "date": ""
     }
    ]
