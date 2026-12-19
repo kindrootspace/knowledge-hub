@@ -1,13 +1,18 @@
 {
- "updated": "2026-12-19 14:11 UTC",
+ "updated": "2026-12-19 18:27 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
+     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 17:22:40 GMT"
+    },
+    {
      "title": "Cambridge chancellor denies misconduct towards students after university investigation",
      "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 10:25:40 GMT"
+     "date": "Sat, 19 Dec 2026 14:49:15 GMT"
     },
     {
      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
@@ -15,27 +20,12 @@
      "date": "Sat, 19 Dec 2026 10:21:20 GMT"
     },
     {
-     "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-     "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 00:27:37 GMT"
+     "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+     "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 17:16:57 GMT"
     },
     {
-     "title": "Dune apologises for costume designer's comments after China premiere cancelled",
-     "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 12:37:58 GMT"
-    },
-    {
-     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-     "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 13:01:23 GMT"
-    },
-    {
-     "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-     "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 13:17:05 GMT"
-    },
-    {
-     "title": "The best albums and songs of 2026",
+     "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
      "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 19 Dec 2026 00:00:00 GMT"
     },
@@ -43,6 +33,16 @@
      "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
      "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 19 Dec 2026 05:57:02 GMT"
+    },
+    {
+     "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+     "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 01:13:58 GMT"
+    },
+    {
+     "title": "You love your partner, but whose family gets you for Christmas?",
+     "link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 01:09:04 GMT"
     }
    ]
   },
@@ -120,7 +120,7 @@
      "date": "Tue, 15 Dec 2026 05:00:12 GMT"
     },
     {
-     "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+     "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
      "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
      "date": "Sat, 19 Dec 2026 11:00:36 GMT"
     },
@@ -140,7 +140,7 @@
    "name": "NPR",
    "items": [
     {
-     "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+     "title": "As in-laws take their property, these widows have no time to mourn",
      "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
      "date": "Sat, 19 Dec 2026 06:58:09 -0500"
     },
@@ -185,50 +185,55 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 14:07:34 +0000"
+     "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+     "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 18:04:30 +0000"
     },
     {
-     "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 13:41:45 +0000"
+     "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+     "link": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 17:52:54 +0000"
     },
     {
-     "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-     "link": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 13:33:31 +0000"
+     "title": "Gas station explosion injures several and destroys cars in Nigeria",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 17:22:24 +0000"
     },
     {
-     "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-     "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 13:29:43 +0000"
+     "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 17:20:20 +0000"
     },
     {
-     "title": "France deploys police nationwide ahead of cost-of-living protests",
-     "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 13:26:57 +0000"
+     "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 17:19:35 +0000"
     },
     {
-     "title": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
-     "link": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 13:21:25 +0000"
+     "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 16:46:55 +0000"
     },
     {
-     "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
-     "link": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 12:58:43 +0000"
+     "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+     "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 15:45:05 +0000"
     },
     {
-     "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-     "link": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 12:35:33 +0000"
+     "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 15:11:58 +0000"
     }
    ]
   },
   {
    "name": "Nature",
    "items": [
+    {
+     "title": "100 Years of Attenborough: a festive song by Nature",
+     "link": "https://www.nature.com/articles/d41586-026-04164-y",
+     "date": ""
+    },
     {
      "title": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
      "link": "https://www.nature.com/articles/s41586-026-11216-w",
@@ -262,11 +267,6 @@
     {
      "title": "The setbacks that catapulted these 14 scientists to career success",
      "link": "https://www.nature.com/articles/d41586-026-04073-0",
-     "date": ""
-    },
-    {
-     "title": "Developing your grant-proposal playbook",
-     "link": "https://www.nature.com/articles/d41586-026-03778-6",
      "date": ""
     }
    ]
