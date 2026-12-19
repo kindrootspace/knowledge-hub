@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 18:27 UTC",
+ "updated": "2026-12-19 22:09 UTC",
  "sources": [
   {
    "name": "BBC News",
@@ -10,9 +10,19 @@
      "date": "Sat, 19 Dec 2026 17:22:40 GMT"
     },
     {
-     "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-     "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 14:49:15 GMT"
+     "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 20:38:17 GMT"
+    },
+    {
+     "title": "Strictly Come Dancing crowns its latest winner",
+     "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 21:49:01 GMT"
+    },
+    {
+     "title": "King's Christmas message to come from Highgrove for first time",
+     "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 22:02:29 GMT"
     },
     {
      "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
@@ -25,24 +35,14 @@
      "date": "Sat, 19 Dec 2026 17:16:57 GMT"
     },
     {
+     "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+     "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 13:17:05 GMT"
+    },
+    {
      "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
      "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 19 Dec 2026 00:00:00 GMT"
-    },
-    {
-     "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
-     "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 05:57:02 GMT"
-    },
-    {
-     "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-     "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 01:13:58 GMT"
-    },
-    {
-     "title": "You love your partner, but whose family gets you for Christmas?",
-     "link": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 01:09:04 GMT"
     }
    ]
   },
@@ -120,6 +120,11 @@
      "date": "Tue, 15 Dec 2026 05:00:12 GMT"
     },
     {
+     "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+     "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+     "date": "Sat, 19 Dec 2026 18:33:08 GMT"
+    },
+    {
      "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
      "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
      "date": "Sat, 19 Dec 2026 11:00:36 GMT"
@@ -128,17 +133,17 @@
      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
      "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
      "date": "Sat, 19 Dec 2026 06:49:56 GMT"
-    },
-    {
-     "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-     "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-     "date": "Fri, 18 Dec 2026 20:48:02 GMT"
     }
    ]
   },
   {
    "name": "NPR",
    "items": [
+    {
+     "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+     "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+     "date": "Sat, 19 Dec 2026 16:00:36 -0500"
+    },
     {
      "title": "As in-laws take their property, these widows have no time to mourn",
      "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -173,11 +178,6 @@
      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
      "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
      "date": "Fri, 18 Dec 2026 10:52:14 -0500"
-    },
-    {
-     "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-     "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-     "date": "Fri, 18 Dec 2026 10:26:52 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-     "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 18:04:30 +0000"
+     "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 22:00:39 +0000"
     },
     {
-     "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-     "link": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 17:52:54 +0000"
+     "title": "Police fire tear gas as anti-government protests sweep France",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 21:53:46 +0000"
     },
     {
-     "title": "Gas station explosion injures several and destroys cars in Nigeria",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 17:22:24 +0000"
+     "title": "Three survivors rescued after US boat strike in Pacific",
+     "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 21:10:29 +0000"
     },
     {
-     "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 17:20:20 +0000"
+     "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+     "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 20:56:48 +0000"
     },
     {
-     "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 17:19:35 +0000"
+     "title": "Israel imposes sweeping movement restrictions across West Bank",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 20:52:16 +0000"
     },
     {
-     "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 16:46:55 +0000"
+     "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+     "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 20:24:59 +0000"
     },
     {
-     "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-     "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 15:45:05 +0000"
+     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+     "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 20:02:06 +0000"
     },
     {
-     "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 15:11:58 +0000"
+     "title": "Spotify Wrapped: How much does it know about you?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 20:00:48 +0000"
     }
    ]
   },
