@@ -1,13 +1,23 @@
 {
- "updated": "2026-12-18 22:48 UTC",
+ "updated": "2026-12-19 02:11 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-     "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 16:03:19 GMT"
+     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 23:54:54 GMT"
+    },
+    {
+     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 00:16:22 GMT"
+    },
+    {
+     "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+     "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 00:27:37 GMT"
     },
     {
      "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
@@ -33,16 +43,6 @@
      "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
      "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss",
      "date": "Fri, 18 Dec 2026 12:28:24 GMT"
-    },
-    {
-     "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-     "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 19:55:02 GMT"
-    },
-    {
-     "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
-     "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 02:38:57 GMT"
     }
    ]
   },
@@ -140,6 +140,11 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+     "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+     "date": "Fri, 18 Dec 2026 18:47:40 -0500"
+    },
+    {
      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
      "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
      "date": "Fri, 18 Dec 2026 10:53:15 -0500"
@@ -173,11 +178,6 @@
      "title": "The organization Charlie Kirk founded looks to a post-Trump future",
      "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
      "date": "Fri, 18 Dec 2026 08:03:38 -0500"
-    },
-    {
-     "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-     "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-     "date": "Fri, 18 Dec 2026 07:24:39 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-     "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 22:43:57 +0000"
+     "title": "Belgian inmates stage prison break worthy of cinema",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 01:34:42 +0000"
     },
     {
-     "title": "How UNESCO’s intangible heritage list became a political flashpoint",
-     "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 22:21:51 +0000"
+     "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+     "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 01:08:07 +0000"
     },
     {
-     "title": "US government to extend Trump tariff refunds to small importers",
-     "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 22:14:40 +0000"
+     "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 00:52:41 +0000"
     },
     {
-     "title": "China launches new remote sensing satellite",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 22:02:14 +0000"
+     "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+     "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 00:43:17 +0000"
     },
     {
-     "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
-     "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 21:38:49 +0000"
+     "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 00:22:17 +0000"
     },
     {
-     "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 21:34:12 +0000"
+     "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 00:00:00 +0000"
     },
     {
-     "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
-     "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 21:29:35 +0000"
+     "title": "Canada’s commitment to international law stops at Palestine",
+     "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 23:55:31 +0000"
     },
     {
-     "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-     "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 20:53:31 +0000"
+     "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+     "link": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+     "date": "Fri, 18 Dec 2026 23:54:45 +0000"
     }
    ]
   },
