@@ -1,9 +1,19 @@
 {
- "updated": "2026-12-19 02:11 UTC",
+ "updated": "2026-12-19 07:55 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
+    {
+     "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+     "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 03:02:12 GMT"
+    },
+    {
+     "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+     "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 04:28:08 GMT"
+    },
     {
      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
@@ -25,24 +35,14 @@
      "date": "Fri, 18 Dec 2026 16:36:56 GMT"
     },
     {
-     "title": "Sir Ranulph Fiennes' wife has power of attorney suspended over 'welfare concerns'",
-     "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 20:19:17 GMT"
+     "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+     "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 05:57:02 GMT"
     },
     {
      "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
      "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
      "date": "Fri, 18 Dec 2026 21:12:38 GMT"
-    },
-    {
-     "title": "Government publishes data on foreign national convictions after legal challenge",
-     "link": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 19:55:04 GMT"
-    },
-    {
-     "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-     "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 12:28:24 GMT"
     }
    ]
   },
@@ -120,14 +120,14 @@
      "date": "Tue, 15 Dec 2026 05:00:12 GMT"
     },
     {
+     "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+     "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+     "date": "Sat, 19 Dec 2026 06:49:56 GMT"
+    },
+    {
      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
      "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
      "date": "Fri, 18 Dec 2026 20:48:02 GMT"
-    },
-    {
-     "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-     "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-     "date": "Fri, 18 Dec 2026 19:23:13 GMT"
     },
     {
      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
@@ -140,7 +140,12 @@
    "name": "NPR",
    "items": [
     {
-     "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+     "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+     "link": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+     "date": "Sat, 19 Dec 2026 02:29:05 -0500"
+    },
+    {
+     "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
      "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
      "date": "Fri, 18 Dec 2026 18:47:40 -0500"
     },
@@ -173,11 +178,6 @@
      "title": "Remembering artist, writer and filmmaker Frank Miller",
      "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
      "date": "Fri, 18 Dec 2026 08:12:39 -0500"
-    },
-    {
-     "title": "The organization Charlie Kirk founded looks to a post-Trump future",
-     "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
-     "date": "Fri, 18 Dec 2026 08:03:38 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Belgian inmates stage prison break worthy of cinema",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 01:34:42 +0000"
+     "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
+     "link": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 07:24:33 +0000"
     },
     {
-     "title": "Death toll from mudslide in Peruvian Andes rises to 21",
-     "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 01:08:07 +0000"
+     "title": "UN extends peacekeeping mission in DR Congo for a year",
+     "link": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 07:17:08 +0000"
     },
     {
-     "title": "Trump threatens to pull US troops in meeting with South Korean leader",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 00:52:41 +0000"
+     "title": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 07:16:03 +0000"
     },
     {
-     "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
-     "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 00:43:17 +0000"
+     "title": "‘I just want my son’: Families of Indian miners reject compensation offer",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 07:07:34 +0000"
     },
     {
-     "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 00:22:17 +0000"
+     "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
+     "link": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 06:52:02 +0000"
     },
     {
-     "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-     "date": "Sat, 19 Dec 2026 00:00:00 +0000"
+     "title": "Hull City under investigation by regulator over stadium security disclosure",
+     "link": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 06:32:13 +0000"
     },
     {
-     "title": "Canada’s commitment to international law stops at Palestine",
-     "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 23:55:31 +0000"
+     "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+     "link": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 06:19:27 +0000"
     },
     {
-     "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-     "link": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-     "date": "Fri, 18 Dec 2026 23:54:45 +0000"
+     "title": "MLS Cup: Vancouver Whitecaps beat New England 1-0 to win first title",
+     "link": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss",
+     "date": "Sat, 19 Dec 2026 05:45:38 +0000"
     }
    ]
   },
