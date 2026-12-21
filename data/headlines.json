@@ -1,23 +1,18 @@
 {
- "updated": "2026-12-20 22:24 UTC",
+ "updated": "2026-12-21 02:06 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
+     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 20 Dec 2026 22:19:15 GMT"
+    },
+    {
      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
      "date": "Sun, 20 Dec 2026 17:57:08 GMT"
-    },
-    {
-     "title": "Watch: BBC reports from Hezbollah protest in Beirut",
-     "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 20 Dec 2026 16:23:27 GMT"
-    },
-    {
-     "title": "Briefings against King over Lords plan must stop, says No 10",
-     "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 20 Dec 2026 19:08:49 GMT"
     },
     {
      "title": "William drags Christmas tree as family laugh in festive photos",
@@ -25,9 +20,19 @@
      "date": "Sun, 20 Dec 2026 13:33:23 GMT"
     },
     {
-     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 20 Dec 2026 22:19:15 GMT"
+     "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+     "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 20 Dec 2026 21:06:14 GMT"
+    },
+    {
+     "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+     "link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 21 Dec 2026 00:12:22 GMT"
+    },
+    {
+     "title": "Watch: Tomasz Schafernaker presents his last forecast for BBC",
+     "link": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 20 Dec 2026 23:52:22 GMT"
     },
     {
      "title": "Snow is on the way - but will it last until Christmas?",
@@ -35,14 +40,9 @@
      "date": "Sun, 20 Dec 2026 13:34:53 GMT"
     },
     {
-     "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-     "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 20 Dec 2026 21:06:14 GMT"
-    },
-    {
-     "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-     "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 20 Dec 2026 15:29:13 GMT"
+     "title": "Briefings against King over Lords plan must stop, says No 10",
+     "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 20 Dec 2026 19:08:49 GMT"
     }
    ]
   },
@@ -120,6 +120,11 @@
      "date": "Wed, 16 Dec 2026 16:31:39 GMT"
     },
     {
+     "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+     "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+     "date": "Sun, 20 Dec 2026 23:07:02 GMT"
+    },
+    {
      "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
      "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
      "date": "Sun, 20 Dec 2026 14:09:17 GMT"
@@ -128,17 +133,17 @@
      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
      "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
      "date": "Sat, 19 Dec 2026 18:33:08 GMT"
-    },
-    {
-     "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
-     "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
-     "date": "Sat, 19 Dec 2026 11:00:36 GMT"
     }
    ]
   },
   {
    "name": "NPR",
    "items": [
+    {
+     "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+     "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+     "date": "Sun, 20 Dec 2026 19:08:55 -0500"
+    },
     {
      "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
      "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
@@ -173,11 +178,6 @@
      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
      "link": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
      "date": "Sun, 20 Dec 2026 03:27:10 -0500"
-    },
-    {
-     "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-     "link": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-     "date": "Sun, 20 Dec 2026 01:27:11 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "What will the end of the UN mission in Lebanon mean?",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-     "date": "Sun, 20 Dec 2026 21:16:55 +0000"
+     "title": "US Senate passes chip export controls amid Nvidia scandal",
+     "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+     "date": "Mon, 21 Dec 2026 01:46:28 +0000"
     },
     {
-     "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-     "date": "Sun, 20 Dec 2026 20:47:08 +0000"
+     "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+     "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+     "date": "Mon, 21 Dec 2026 01:19:57 +0000"
     },
     {
-     "title": "Local New York governments sue Trump over Lake Ontario name change",
-     "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-     "date": "Sun, 20 Dec 2026 20:40:02 +0000"
+     "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+     "date": "Mon, 21 Dec 2026 00:51:23 +0000"
     },
     {
-     "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-     "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-     "date": "Sun, 20 Dec 2026 20:19:08 +0000"
+     "title": "Cyberattack targets Libya’s government websites, disrupts services",
+     "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+     "date": "Mon, 21 Dec 2026 00:37:47 +0000"
     },
     {
-     "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-     "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-     "date": "Sun, 20 Dec 2026 20:01:23 +0000"
+     "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+     "link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+     "date": "Mon, 21 Dec 2026 00:10:26 +0000"
     },
     {
-     "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-     "date": "Sun, 20 Dec 2026 19:32:57 +0000"
+     "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+     "date": "Mon, 21 Dec 2026 00:00:00 +0000"
     },
     {
-     "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-     "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-     "date": "Sun, 20 Dec 2026 18:37:44 +0000"
+     "title": "Students narrowly escape university fire in Hama, Syria",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+     "date": "Sun, 20 Dec 2026 23:46:22 +0000"
     },
     {
-     "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
-     "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-     "date": "Sun, 20 Dec 2026 18:33:17 +0000"
+     "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+     "date": "Sun, 20 Dec 2026 23:32:15 +0000"
     }
    ]
   },
