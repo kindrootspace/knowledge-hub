@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-22 16:47 UTC",
+ "updated": "2026-12-22 21:58 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Sixth man jailed for sexual abuse of Joanne Young",
-     "link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
-     "date": "Tue, 22 Dec 2026 14:15:43 GMT"
+     "title": "Police hunt seventh suspect in Joanne Young case",
+     "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 19:01:53 GMT"
     },
     {
-     "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
-     "link": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
-     "date": "Tue, 22 Dec 2026 15:40:31 GMT"
+     "title": "What we know about Ukraine's new ballistic missile",
+     "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 20:04:03 GMT"
     },
     {
      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
@@ -20,29 +20,29 @@
      "date": "Tue, 22 Dec 2026 16:02:27 GMT"
     },
     {
-     "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
-     "link": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
-     "date": "Tue, 22 Dec 2026 06:15:16 GMT"
+     "title": "SpaceX makes historic double catch of Starship rocket",
+     "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 20:13:34 GMT"
     },
     {
-     "title": "Six members of Maradona's medical team guilty of contributing to his death",
-     "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-     "date": "Tue, 22 Dec 2026 16:22:21 GMT"
-    },
-    {
-     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-     "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-     "date": "Tue, 22 Dec 2026 15:18:27 GMT"
-    },
-    {
-     "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-     "link": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
-     "date": "Tue, 22 Dec 2026 12:51:13 GMT"
+     "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
+     "link": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 17:41:51 GMT"
     },
     {
      "title": "Festive 1p supermarket veg sale causes farmer fury",
      "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
      "date": "Tue, 22 Dec 2026 15:02:11 GMT"
+    },
+    {
+     "title": "Six members of Maradona's medical team guilty of contributing to his death",
+     "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 17:58:06 GMT"
+    },
+    {
+     "title": "Severe weather threatens busy US holiday travel",
+     "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 21:24:46 GMT"
     }
    ]
   },
@@ -140,12 +140,17 @@
    "name": "NPR",
    "items": [
     {
+     "title": "CDC releases a measles-response plan, but it's short on specifics",
+     "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+     "date": "Tue, 22 Dec 2026 12:51:18 -0500"
+    },
+    {
      "title": "OpenAI agents wrote poetry and organized a 'wedding'",
      "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
      "date": "Tue, 22 Dec 2026 11:12:09 -0500"
     },
     {
-     "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
+     "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
      "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
      "date": "Tue, 22 Dec 2026 10:48:40 -0500"
     },
@@ -173,11 +178,6 @@
      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
      "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
      "date": "Tue, 22 Dec 2026 08:10:33 -0500"
-    },
-    {
-     "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-     "link": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-     "date": "Tue, 22 Dec 2026 07:20:54 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Diego Maradona: The people’s anti-colonial footballer",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss",
-     "date": "Tue, 22 Dec 2026 16:03:58 +0000"
+     "title": "Father tries to build a life in Spain after Israel killed his wife and son",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 21:31:52 +0000"
     },
     {
-     "title": "India’s coal mine disaster: Families clash with government over delays",
-     "link": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
-     "date": "Tue, 22 Dec 2026 15:55:13 +0000"
+     "title": "Are Hezbollah protests an existential fight?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 21:26:19 +0000"
     },
     {
-     "title": "Fifth baby dies from cold as Israel restricts aid to Gaza",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss",
-     "date": "Tue, 22 Dec 2026 15:50:33 +0000"
+     "title": "Blackouts and high prices dim Christmas in Cuba",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 21:21:46 +0000"
     },
     {
-     "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-     "date": "Tue, 22 Dec 2026 15:22:51 +0000"
+     "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 21:19:02 +0000"
     },
     {
-     "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-     "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-     "date": "Tue, 22 Dec 2026 15:06:08 +0000"
+     "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+     "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 21:09:30 +0000"
     },
     {
-     "title": "Grieving families receive bodies of miners killed in India blast",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
-     "date": "Tue, 22 Dec 2026 14:58:17 +0000"
+     "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+     "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 20:57:23 +0000"
     },
     {
-     "title": "Spanish Supreme Court upholds ex-football chief Rubiales ‘kiss’ conviction",
-     "link": "https://www.aljazeera.com/sports/2026/12/22/spanish-supreme-court-confirms-kiss-conviction-of-ex-football-chief-rubiales?traffic_source=rss",
-     "date": "Tue, 22 Dec 2026 14:54:23 +0000"
+     "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+     "link": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 20:57:10 +0000"
     },
     {
-     "title": "Chilean police use water cannons against river pollution protesters",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/chilean-police-use-water-cannons-against-river-pollution-protesters?traffic_source=rss",
-     "date": "Tue, 22 Dec 2026 14:46:32 +0000"
+     "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 20:27:52 +0000"
     }
    ]
   },
