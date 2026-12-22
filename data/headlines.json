@@ -1,18 +1,28 @@
 {
- "updated": "2026-12-22 01:26 UTC",
+ "updated": "2026-12-22 08:55 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Joanne Young 'hero of our time,' says judge as ex-husband sentenced to life",
+     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 06:54:51 GMT"
+    },
+    {
+     "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
+     "link": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 06:15:16 GMT"
+    },
+    {
+     "title": "'Silence isn't an option': Joanne Young urges men to speak up after ex-husband jailed for life",
      "link": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss",
      "date": "Mon, 21 Dec 2026 19:25:27 GMT"
     },
     {
-     "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
-     "link": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 21 Dec 2026 17:07:34 GMT"
+     "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+     "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 07:54:31 GMT"
     },
     {
      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
@@ -20,29 +30,19 @@
      "date": "Tue, 22 Dec 2026 00:08:36 GMT"
     },
     {
-     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 21 Dec 2026 22:52:24 GMT"
+     "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
+     "link": "https://www.bbc.co.uk/news/articles/c6n83ddjxj3po?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 06:00:13 GMT"
     },
     {
-     "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-     "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 21 Dec 2026 21:13:41 GMT"
+     "title": "Iranians tell of escalating torture and executions",
+     "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 06:00:17 GMT"
     },
     {
-     "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-     "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 21 Dec 2026 17:59:27 GMT"
-    },
-    {
-     "title": "Cambridge chancellor asked to step back after misconduct allegations",
-     "link": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 21 Dec 2026 18:53:31 GMT"
-    },
-    {
-     "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-     "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 21 Dec 2026 22:44:35 GMT"
+     "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
+     "link": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 05:06:48 GMT"
     }
    ]
   },
@@ -50,9 +50,19 @@
    "name": "BBC Business",
    "items": [
     {
+     "title": "Government borrows less than expected in November",
+     "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 08:12:50 GMT"
+    },
+    {
      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 21 Dec 2026 22:52:24 GMT"
+     "date": "Tue, 22 Dec 2026 06:54:51 GMT"
+    },
+    {
+     "title": "US passes bill to ban prediction market bets on death and war",
+     "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 02:55:57 GMT"
     },
     {
      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
@@ -60,14 +70,14 @@
      "date": "Tue, 22 Dec 2026 00:01:13 GMT"
     },
     {
+     "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+     "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+     "date": "Tue, 22 Dec 2026 07:28:17 GMT"
+    },
+    {
      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
      "date": "Mon, 21 Dec 2026 20:46:23 GMT"
-    },
-    {
-     "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-     "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 21 Dec 2026 00:43:14 GMT"
     },
     {
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -75,25 +85,20 @@
      "date": "Mon, 21 Dec 2026 22:46:57 GMT"
     },
     {
-     "title": "We're optimistic about the new Spanish government",
-     "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 21 Dec 2026 00:27:51 GMT"
-    },
-    {
-     "title": "'Dunesday' helps smash US box office record with $465m weekend",
-     "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 20 Dec 2026 20:05:13 GMT"
-    },
-    {
-     "title": "South East Water shareholders exploring possible sale",
-     "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 21 Dec 2026 10:50:14 GMT"
+     "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+     "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 21 Dec 2026 00:43:14 GMT"
     }
    ]
   },
   {
    "name": "Guardian World",
    "items": [
+    {
+     "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+     "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+     "date": "Tue, 22 Dec 2026 05:00:56 GMT"
+    },
     {
      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
      "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
@@ -115,11 +120,6 @@
      "date": "Fri, 18 Dec 2026 20:06:26 GMT"
     },
     {
-     "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-     "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-     "date": "Thu, 17 Dec 2026 21:58:47 GMT"
-    },
-    {
      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
      "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
      "date": "Mon, 21 Dec 2026 16:32:03 GMT"
@@ -139,6 +139,11 @@
   {
    "name": "NPR",
    "items": [
+    {
+     "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+     "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+     "date": "Tue, 22 Dec 2026 02:19:02 -0500"
+    },
     {
      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
      "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
@@ -173,11 +178,6 @@
      "title": "Doomsday prepping is having a mainstream moment. Here's why",
      "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
      "date": "Mon, 21 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-     "link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
-     "date": "Mon, 21 Dec 2026 05:00:00 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Sirens sound as Kuwait comes under Iranian attack",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-     "date": "Tue, 22 Dec 2026 00:20:07 +0000"
+     "title": "The German government risks losing the public on foreign policy",
+     "link": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 08:18:29 +0000"
     },
     {
-     "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-     "date": "Tue, 22 Dec 2026 00:00:00 +0000"
+     "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+     "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 08:14:20 +0000"
     },
     {
-     "title": "North Korea adopts new measures to strengthen nuclear arsenal",
-     "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-     "date": "Mon, 21 Dec 2026 23:43:42 +0000"
+     "title": "MERS cases confirmed in China: Here’s what you need to know",
+     "link": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 07:55:59 +0000"
     },
     {
-     "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-     "link": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-     "date": "Mon, 21 Dec 2026 23:42:12 +0000"
+     "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+     "link": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 07:43:20 +0000"
     },
     {
-     "title": "Iraq condemns drone strike amid suspicion of assassination",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-     "date": "Mon, 21 Dec 2026 23:38:01 +0000"
+     "title": "As the AfD enters power, some in eastern Germany organise to resist",
+     "link": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 07:05:48 +0000"
     },
     {
-     "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
-     "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-     "date": "Mon, 21 Dec 2026 23:35:31 +0000"
+     "title": "Are Israel’s far-right media outlets and Nation State Law under attack?",
+     "link": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 07:02:18 +0000"
     },
     {
-     "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-     "date": "Mon, 21 Dec 2026 22:07:32 +0000"
+     "title": "Why cleaning human waste in Pakistan is a question of caste",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 06:01:05 +0000"
     },
     {
-     "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-     "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-     "date": "Mon, 21 Dec 2026 21:55:59 +0000"
+     "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+     "link": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+     "date": "Tue, 22 Dec 2026 05:30:27 +0000"
     }
    ]
   },
