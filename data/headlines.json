@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23 17:17 UTC",
+ "updated": "2026-12-23 22:57 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-     "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 13:37:26 GMT"
+     "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
+     "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 23 Dec 2026 21:51:27 GMT"
     },
     {
-     "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
      "date": "Wed, 23 Dec 2026 14:08:12 GMT"
     },
@@ -25,24 +25,24 @@
      "date": "Wed, 23 Dec 2026 15:16:52 GMT"
     },
     {
-     "title": "Medals stolen from ex armed forces minister",
+     "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+     "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 23 Dec 2026 22:16:20 GMT"
+    },
+    {
+     "title": "Lord offers £50k for ex-minister's stolen medals",
      "link": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 16:57:04 GMT"
+     "date": "Wed, 23 Dec 2026 20:04:41 GMT"
+    },
+    {
+     "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+     "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 23 Dec 2026 22:00:01 GMT"
     },
     {
      "title": "Man jailed after abuse victim signalled stranger",
      "link": "https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o?at_medium=RSS&at_campaign=rss",
      "date": "Wed, 23 Dec 2026 16:06:58 GMT"
-    },
-    {
-     "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-     "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 16:54:36 GMT"
-    },
-    {
-     "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-     "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 00:36:26 GMT"
     }
    ]
   },
@@ -95,6 +95,11 @@
    "name": "Guardian World",
    "items": [
     {
+     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+     "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+     "date": "Wed, 23 Dec 2026 20:55:41 GMT"
+    },
+    {
      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
      "date": "Wed, 23 Dec 2026 06:00:25 GMT"
@@ -115,9 +120,9 @@
      "date": "Mon, 21 Dec 2026 16:37:32 GMT"
     },
     {
-     "title": "Storm Diane batters Spain with 20-metre waves",
-     "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-     "date": "Mon, 21 Dec 2026 09:28:17 GMT"
+     "title": "Six people arrested in Panama over deaths of two American women",
+     "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+     "date": "Wed, 23 Dec 2026 18:40:47 GMT"
     },
     {
      "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
@@ -128,17 +133,17 @@
      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
      "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
      "date": "Wed, 23 Dec 2026 14:57:51 GMT"
-    },
-    {
-     "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-     "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-     "date": "Wed, 23 Dec 2026 13:35:13 GMT"
     }
    ]
   },
   {
    "name": "NPR",
    "items": [
+    {
+     "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+     "date": "Wed, 23 Dec 2026 12:19:49 -0500"
+    },
     {
      "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
      "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
@@ -170,11 +175,6 @@
      "date": "Wed, 23 Dec 2026 05:00:00 -0500"
     },
     {
-     "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
-     "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
-     "date": "Wed, 23 Dec 2026 05:00:00 -0500"
-    },
-    {
      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
      "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
      "date": "Wed, 23 Dec 2026 05:00:00 -0500"
@@ -185,50 +185,55 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Is NATO still fit for purpose? Military chief on a changing threat",
-     "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-     "date": "Wed, 23 Dec 2026 17:00:00 +0000"
+     "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+     "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+     "date": "Wed, 23 Dec 2026 22:32:54 +0000"
     },
     {
-     "title": "People in Lebanon adapt to protests and road closures",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-     "date": "Wed, 23 Dec 2026 16:38:11 +0000"
+     "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+     "date": "Wed, 23 Dec 2026 21:54:24 +0000"
     },
     {
-     "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-     "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-     "date": "Wed, 23 Dec 2026 16:34:23 +0000"
+     "title": "South Korean students protest ousting of Supreme Court chief justice",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+     "date": "Wed, 23 Dec 2026 21:43:40 +0000"
     },
     {
-     "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-     "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-     "date": "Wed, 23 Dec 2026 16:12:58 +0000"
+     "title": "International force to deploy to Gaza by February: Board of Peace official",
+     "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+     "date": "Wed, 23 Dec 2026 21:43:13 +0000"
     },
     {
-     "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-     "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-     "date": "Wed, 23 Dec 2026 15:52:23 +0000"
+     "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+     "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+     "date": "Wed, 23 Dec 2026 21:34:45 +0000"
     },
     {
-     "title": "Iran’s strategy for a wider war and building economic resilience",
-     "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-     "date": "Wed, 23 Dec 2026 15:43:05 +0000"
+     "title": "Beirut port blast: Are victims’ families closer to justice?",
+     "link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+     "date": "Wed, 23 Dec 2026 21:33:30 +0000"
     },
     {
-     "title": "Chelsea’s Cole Palmer has home burgled during Premier League game",
-     "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-     "date": "Wed, 23 Dec 2026 15:35:54 +0000"
+     "title": "Is Trump planning to invade Cuba? What we know",
+     "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+     "date": "Wed, 23 Dec 2026 21:33:27 +0000"
     },
     {
-     "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
-     "link": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
-     "date": "Wed, 23 Dec 2026 15:05:33 +0000"
+     "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+     "link": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+     "date": "Wed, 23 Dec 2026 21:32:01 +0000"
     }
    ]
   },
   {
    "name": "Nature",
    "items": [
+    {
+     "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+     "link": "https://www.nature.com/articles/d41586-026-03924-0",
+     "date": ""
+    },
     {
      "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
      "link": "https://www.nature.com/articles/s41586-026-11569-2",
@@ -255,18 +260,13 @@
      "date": ""
     },
     {
+     "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+     "link": "https://www.nature.com/articles/d41586-026-04180-y",
+     "date": ""
+    },
+    {
      "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
      "link": "https://www.nature.com/articles/d41586-026-04157-x",
-     "date": ""
-    },
-    {
-     "title": "AI can use smartwatch signals to detect high blood pressure",
-     "link": "https://www.nature.com/articles/d41586-026-03871-w",
-     "date": ""
-    },
-    {
-     "title": "PubPeer to pay moderators as numbers of comments climb",
-     "link": "https://www.nature.com/articles/d41586-026-04105-9",
      "date": ""
     }
    ]
