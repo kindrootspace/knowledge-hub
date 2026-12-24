@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 17:45 UTC",
+ "updated": "2026-12-24 22:56 UTC",
  "sources": [
   {
    "name": "BBC News",
@@ -10,19 +10,24 @@
      "date": "Thu, 24 Dec 2026 17:14:35 GMT"
     },
     {
-     "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-     "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 12:22:55 GMT"
+     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+     "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 20:56:02 GMT"
     },
     {
-     "title": "Drone restrictions introduced at over 150 UK defence sites",
-     "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 09:11:03 GMT"
+     "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+     "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 22:28:24 GMT"
     },
     {
-     "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-     "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 12:08:05 GMT"
+     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 21:22:33 GMT"
+    },
+    {
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 20:54:43 GMT"
     },
     {
      "title": "Who died in 2026? Notable deaths of the year",
@@ -30,19 +35,14 @@
      "date": "Thu, 24 Dec 2026 00:09:06 GMT"
     },
     {
-     "title": "Nasa shares image of 'Christmas Tree' star cluster",
-     "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 14:22:48 GMT"
+     "title": "Exceptionally mild Christmas puts century-old record at risk",
+     "link": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 13:22:02 GMT"
     },
     {
      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
      "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 24 Dec 2026 17:33:06 GMT"
-    },
-    {
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 15:31:12 GMT"
     }
    ]
   },
@@ -65,6 +65,11 @@
      "date": "Thu, 24 Dec 2026 14:25:11 GMT"
     },
     {
+     "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+     "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 19:16:27 GMT"
+    },
+    {
      "title": "Giant airship company goes into administration",
      "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 24 Dec 2026 13:34:28 GMT"
@@ -83,11 +88,6 @@
      "title": "Festive 1p supermarket veg sale causes farmer fury",
      "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
      "date": "Tue, 22 Dec 2026 15:02:11 GMT"
-    },
-    {
-     "title": "Why new US chip controls will be all but impossible to enforce",
-     "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 09:57:01 GMT"
     }
    ]
   },
@@ -140,6 +140,16 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+     "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+     "date": "Thu, 24 Dec 2026 16:27:24 -0500"
+    },
+    {
+     "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+     "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+     "date": "Thu, 24 Dec 2026 14:39:49 -0500"
+    },
+    {
      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
      "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
      "date": "Thu, 24 Dec 2026 09:40:34 -0500"
@@ -160,16 +170,6 @@
      "date": "Thu, 24 Dec 2026 05:01:00 -0500"
     },
     {
-     "title": "Listen to NPR's favorite student podcasts from fourth graders",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-     "date": "Thu, 24 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-     "date": "Thu, 24 Dec 2026 05:00:00 -0500"
-    },
-    {
      "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
      "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
      "date": "Thu, 24 Dec 2026 05:00:00 -0500"
@@ -185,44 +185,89 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-     "link": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
-     "date": "Thu, 24 Dec 2026 17:21:51 +0000"
+     "title": "What’s behind the record $1 trillion US holiday shopping spree?",
+     "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+     "date": "Thu, 24 Dec 2026 22:08:21 +0000"
     },
     {
-     "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-     "link": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-     "date": "Thu, 24 Dec 2026 17:00:29 +0000"
+     "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
+     "date": "Thu, 24 Dec 2026 21:29:16 +0000"
     },
     {
-     "title": "Can India challenge China’s manufacturing dominance?",
-     "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-     "date": "Thu, 24 Dec 2026 17:00:00 +0000"
+     "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+     "date": "Thu, 24 Dec 2026 20:30:39 +0000"
     },
     {
-     "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
-     "link": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
-     "date": "Thu, 24 Dec 2026 16:57:21 +0000"
+     "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+     "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+     "date": "Thu, 24 Dec 2026 20:24:59 +0000"
     },
     {
-     "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-     "date": "Thu, 24 Dec 2026 16:36:17 +0000"
+     "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+     "date": "Thu, 24 Dec 2026 20:19:29 +0000"
     },
     {
-     "title": "Two Indian crew missing after tankers struck off Oman coast",
-     "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
-     "date": "Thu, 24 Dec 2026 16:04:11 +0000"
+     "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
+     "date": "Thu, 24 Dec 2026 19:52:23 +0000"
     },
     {
-     "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
-     "date": "Thu, 24 Dec 2026 15:55:10 +0000"
+     "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+     "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+     "date": "Thu, 24 Dec 2026 19:36:19 +0000"
     },
     {
-     "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-     "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
-     "date": "Thu, 24 Dec 2026 15:00:34 +0000"
+     "title": "Three killed, several injured in Damascus taxi explosion",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+     "date": "Thu, 24 Dec 2026 19:28:18 +0000"
+    }
+   ]
+  },
+  {
+   "name": "Nature",
+   "items": [
+    {
+     "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
+     "link": "https://www.nature.com/articles/d41586-026-03924-0",
+     "date": ""
+    },
+    {
+     "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
+     "link": "https://www.nature.com/articles/s41586-026-11569-2",
+     "date": ""
+    },
+    {
+     "title": "Defective human somitogenesis in the absence of HOX genes",
+     "link": "https://www.nature.com/articles/s41586-026-11564-7",
+     "date": ""
+    },
+    {
+     "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
+     "link": "https://www.nature.com/articles/d41586-026-03609-8",
+     "date": ""
+    },
+    {
+     "title": "Robotic telesurgery brings surgical expertise across continents",
+     "link": "https://www.nature.com/articles/d41586-026-03946-8",
+     "date": ""
+    },
+    {
+     "title": "Improving our historical record",
+     "link": "https://www.nature.com/articles/d41586-026-04093-w",
+     "date": ""
+    },
+    {
+     "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+     "link": "https://www.nature.com/articles/d41586-026-04180-y",
+     "date": ""
+    },
+    {
+     "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
+     "link": "https://www.nature.com/articles/d41586-026-04157-x",
+     "date": ""
     }
    ]
   }
