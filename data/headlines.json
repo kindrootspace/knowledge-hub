@@ -1,43 +1,43 @@
 {
- "updated": "2026-12-25 10:34 UTC",
+ "updated": "2026-12-25 17:46 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Camilla to miss traditional service at Sandringham due to flu",
+     "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+     "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 15:33:54 GMT"
+    },
+    {
+     "title": "Watch: The King's Christmas message in full",
+     "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 15:10:04 GMT"
+    },
+    {
+     "title": "Camilla misses traditional service at Sandringham due to flu",
      "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 10:32:25 GMT"
+     "date": "Fri, 25 Dec 2026 14:18:05 GMT"
     },
     {
-     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 09:57:25 GMT"
+     "date": "Fri, 25 Dec 2026 13:03:48 GMT"
     },
     {
-     "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
-     "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 20:56:02 GMT"
+     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+     "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 15:19:36 GMT"
     },
     {
-     "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-     "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 22:28:24 GMT"
+     "title": "China warns of global economic chaos over US chip law",
+     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 14:01:20 GMT"
     },
     {
-     "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-     "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 00:02:53 GMT"
-    },
-    {
-     "title": "UK records its mildest Christmas Day morning on record",
-     "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 09:58:08 GMT"
-    },
-    {
-     "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-     "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 00:06:55 GMT"
+     "title": "Harry Potter fans and critics give their verdicts on new TV show",
+     "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 17:42:42 GMT"
     },
     {
      "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
@@ -140,6 +140,26 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+     "date": "Fri, 25 Dec 2026 12:33:44 -0500"
+    },
+    {
+     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+     "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+     "date": "Fri, 25 Dec 2026 07:21:37 -0500"
+    },
+    {
+     "title": "How AI companies can avoid paying their fair share",
+     "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+     "date": "Fri, 25 Dec 2026 07:00:00 -0500"
+    },
+    {
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "date": "Fri, 25 Dec 2026 05:56:42 -0500"
+    },
+    {
      "title": "How 'love thy neighbor' became a political rallying cry",
      "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
      "date": "Fri, 25 Dec 2026 05:00:00 -0500"
@@ -150,34 +170,14 @@
      "date": "Fri, 25 Dec 2026 04:47:36 -0500"
     },
     {
-     "title": "California encourages Colorado River states to follow its lead",
-     "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-     "date": "Fri, 25 Dec 2026 00:01:00 -0500"
+     "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
+     "date": "Fri, 25 Dec 2026 04:47:07 -0500"
     },
     {
-     "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-     "date": "Thu, 24 Dec 2026 16:27:24 -0500"
-    },
-    {
-     "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-     "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-     "date": "Thu, 24 Dec 2026 14:39:49 -0500"
-    },
-    {
-     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-     "date": "Thu, 24 Dec 2026 09:40:34 -0500"
-    },
-    {
-     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-     "date": "Thu, 24 Dec 2026 06:30:18 -0500"
-    },
-    {
-     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-     "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-     "date": "Thu, 24 Dec 2026 06:13:06 -0500"
+     "title": "Woman recalls how she became an organ donor for a child",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
+     "date": "Fri, 25 Dec 2026 04:46:32 -0500"
     }
    ]
   },
@@ -185,89 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-     "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 10:04:12 +0000"
+     "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+     "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 16:09:27 +0000"
     },
     {
-     "title": "Israeli army probe finds it killed its own soldier in Gaza",
-     "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 09:54:06 +0000"
+     "title": "Europe’s far right says it is saving Christmas; but from whom?",
+     "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 15:11:51 +0000"
     },
     {
-     "title": "The language of Jesus, on the lips of Syria’s children",
-     "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 09:28:42 +0000"
+     "title": "Finland says it likely shot down an armed Russian cruise missile",
+     "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 15:10:00 +0000"
     },
     {
-     "title": "Syrians celebrate Christmas amid instability",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 09:00:52 +0000"
+     "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+     "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 15:02:20 +0000"
     },
     {
-     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-     "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 08:54:51 +0000"
+     "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+     "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 14:29:32 +0000"
     },
     {
-     "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 08:49:21 +0000"
+     "title": "China launches remote-sensing satellites",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 14:28:11 +0000"
     },
     {
-     "title": "A Christmas of grief for Venezuela families six months after earthquake",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 08:46:24 +0000"
+     "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 14:15:09 +0000"
     },
     {
-     "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
-     "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 08:15:01 +0000"
-    }
-   ]
-  },
-  {
-   "name": "Nature",
-   "items": [
-    {
-     "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
-     "link": "https://www.nature.com/articles/d41586-026-03924-0",
-     "date": ""
-    },
-    {
-     "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
-     "link": "https://www.nature.com/articles/s41586-026-11569-2",
-     "date": ""
-    },
-    {
-     "title": "Defective human somitogenesis in the absence of HOX genes",
-     "link": "https://www.nature.com/articles/s41586-026-11564-7",
-     "date": ""
-    },
-    {
-     "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
-     "link": "https://www.nature.com/articles/d41586-026-03609-8",
-     "date": ""
-    },
-    {
-     "title": "Robotic telesurgery brings surgical expertise across continents",
-     "link": "https://www.nature.com/articles/d41586-026-03946-8",
-     "date": ""
-    },
-    {
-     "title": "Improving our historical record",
-     "link": "https://www.nature.com/articles/d41586-026-04093-w",
-     "date": ""
-    },
-    {
-     "title": "Climate change is causing more clouds to form at night — amplifying global warming",
-     "link": "https://www.nature.com/articles/d41586-026-04180-y",
-     "date": ""
-    },
-    {
-     "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
-     "link": "https://www.nature.com/articles/d41586-026-04157-x",
-     "date": ""
+     "title": "Russia says ceasefire holding as both sides report thousands of violations",
+     "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 13:23:27 +0000"
     }
    ]
   }
