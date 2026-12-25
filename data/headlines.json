@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-25 03:07 UTC",
+ "updated": "2026-12-25 10:34 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 17:14:35 GMT"
+     "title": "Camilla to miss traditional service at Sandringham due to flu",
+     "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 10:32:25 GMT"
     },
     {
-     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+     "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 09:57:25 GMT"
+    },
+    {
+     "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 24 Dec 2026 20:56:02 GMT"
-    },
-    {
-     "title": "Royal Family to attend traditional Christmas service at Sandringham",
-     "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 01:59:32 GMT"
     },
     {
      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
@@ -30,9 +30,9 @@
      "date": "Fri, 25 Dec 2026 00:02:53 GMT"
     },
     {
-     "title": "Storms bring flight chaos and flood warnings to US",
-     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 01:21:15 GMT"
+     "title": "UK records its mildest Christmas Day morning on record",
+     "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 09:58:08 GMT"
     },
     {
      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
@@ -40,9 +40,9 @@
      "date": "Fri, 25 Dec 2026 00:06:55 GMT"
     },
     {
-     "title": "Warning for festive swims as large waves and high tides forecast",
-     "link": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 18:10:35 GMT"
+     "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+     "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 01:25:04 GMT"
     }
    ]
   },
@@ -140,6 +140,21 @@
    "name": "NPR",
    "items": [
     {
+     "title": "How 'love thy neighbor' became a political rallying cry",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+     "date": "Fri, 25 Dec 2026 05:00:00 -0500"
+    },
+    {
+     "title": "Morning news brief",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+     "date": "Fri, 25 Dec 2026 04:47:36 -0500"
+    },
+    {
+     "title": "California encourages Colorado River states to follow its lead",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+     "date": "Fri, 25 Dec 2026 00:01:00 -0500"
+    },
+    {
      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
      "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
      "date": "Thu, 24 Dec 2026 16:27:24 -0500"
@@ -163,21 +178,6 @@
      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
      "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
      "date": "Thu, 24 Dec 2026 06:13:06 -0500"
-    },
-    {
-     "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-     "date": "Thu, 24 Dec 2026 05:01:00 -0500"
-    },
-    {
-     "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-     "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
-     "date": "Thu, 24 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
-     "date": "Thu, 24 Dec 2026 05:00:00 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 02:37:00 +0000"
+     "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+     "link": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 10:04:12 +0000"
     },
     {
-     "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 02:30:55 +0000"
+     "title": "Israeli army probe finds it killed its own soldier in Gaza",
+     "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 09:54:06 +0000"
     },
     {
-     "title": "Can Libya overcome its divisions and build a unified army?",
-     "link": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 02:30:16 +0000"
+     "title": "The language of Jesus, on the lips of Syria’s children",
+     "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 09:28:42 +0000"
     },
     {
-     "title": "Gaza’s Christians mark fourth Christmas amid genocide",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 01:19:07 +0000"
+     "title": "Syrians celebrate Christmas amid instability",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 09:00:52 +0000"
     },
     {
-     "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-     "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 01:15:21 +0000"
+     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+     "link": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 08:54:51 +0000"
     },
     {
-     "title": "A Christmas message from the International Space Station",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 00:36:09 +0000"
+     "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 08:49:21 +0000"
     },
     {
-     "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-     "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 00:21:25 +0000"
+     "title": "A Christmas of grief for Venezuela families six months after earthquake",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 08:46:24 +0000"
     },
     {
-     "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 00:00:00 +0000"
+     "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+     "link": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 08:15:01 +0000"
     }
    ]
   },
