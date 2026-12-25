@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 17:46 UTC",
+ "updated": "2026-12-25 22:56 UTC",
  "sources": [
   {
    "name": "BBC News",
@@ -15,19 +15,14 @@
      "date": "Fri, 25 Dec 2026 15:10:04 GMT"
     },
     {
-     "title": "Camilla misses traditional service at Sandringham due to flu",
-     "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 14:18:05 GMT"
+     "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 22:23:34 GMT"
     },
     {
-     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-     "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 13:03:48 GMT"
-    },
-    {
-     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-     "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 15:19:36 GMT"
+     "title": "Strictly Come Dancing crowns its Christmas champions",
+     "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 18:38:38 GMT"
     },
     {
      "title": "China warns of global economic chaos over US chip law",
@@ -40,6 +35,11 @@
      "date": "Fri, 25 Dec 2026 17:42:42 GMT"
     },
     {
+     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+     "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 15:19:36 GMT"
+    },
+    {
      "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
      "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
      "date": "Fri, 25 Dec 2026 01:25:04 GMT"
@@ -49,6 +49,11 @@
   {
    "name": "BBC Business",
    "items": [
+    {
+     "title": "China warns of global economic chaos over US chip law",
+     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 14:01:20 GMT"
+    },
     {
      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
@@ -70,11 +75,6 @@
      "date": "Thu, 24 Dec 2026 19:16:27 GMT"
     },
     {
-     "title": "Giant airship company goes into administration",
-     "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 13:34:28 GMT"
-    },
-    {
      "title": "Pet owners given more information on vet costs as reforms kick in",
      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
      "date": "Wed, 23 Dec 2026 15:14:00 GMT"
@@ -85,9 +85,9 @@
      "date": "Thu, 24 Dec 2026 03:20:17 GMT"
     },
     {
-     "title": "Festive 1p supermarket veg sale causes farmer fury",
-     "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-     "date": "Tue, 22 Dec 2026 15:02:11 GMT"
+     "title": "Giant airship company goes into administration",
+     "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 13:34:28 GMT"
     }
    ]
   },
@@ -140,6 +140,16 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Faith leaders warn AI personhood would harm society",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+     "date": "Fri, 25 Dec 2026 17:23:20 -0500"
+    },
+    {
+     "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+     "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+     "date": "Fri, 25 Dec 2026 13:50:32 -0500"
+    },
+    {
      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
      "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
      "date": "Fri, 25 Dec 2026 12:33:44 -0500"
@@ -168,16 +178,6 @@
      "title": "Morning news brief",
      "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
      "date": "Fri, 25 Dec 2026 04:47:36 -0500"
-    },
-    {
-     "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
-     "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
-     "date": "Fri, 25 Dec 2026 04:47:07 -0500"
-    },
-    {
-     "title": "Woman recalls how she became an organ donor for a child",
-     "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
-     "date": "Fri, 25 Dec 2026 04:46:32 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-     "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 16:09:27 +0000"
+     "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+     "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 22:13:39 +0000"
     },
     {
-     "title": "Europe’s far right says it is saving Christmas; but from whom?",
-     "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 15:11:51 +0000"
+     "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 21:58:09 +0000"
     },
     {
-     "title": "Finland says it likely shot down an armed Russian cruise missile",
-     "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 15:10:00 +0000"
+     "title": "UK homeless remain on streets despite PM’s festive pledge",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 20:56:10 +0000"
     },
     {
-     "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-     "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 15:02:20 +0000"
+     "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 20:51:52 +0000"
     },
     {
-     "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-     "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 14:29:32 +0000"
+     "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 20:18:38 +0000"
     },
     {
-     "title": "China launches remote-sensing satellites",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 14:28:11 +0000"
+     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+     "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 20:12:52 +0000"
     },
     {
-     "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 14:15:09 +0000"
+     "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 19:45:43 +0000"
     },
     {
-     "title": "Russia says ceasefire holding as both sides report thousands of violations",
-     "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 13:23:27 +0000"
+     "title": "Israeli strikes leave widespread destruction across Gaza",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 19:15:44 +0000"
     }
    ]
   }
