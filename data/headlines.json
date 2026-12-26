@@ -1,33 +1,18 @@
 {
- "updated": "2026-12-25 22:56 UTC",
+ "updated": "2026-12-26 03:01 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
+     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 26 Dec 2026 02:03:46 GMT"
+    },
+    {
      "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
      "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
      "date": "Fri, 25 Dec 2026 15:33:54 GMT"
-    },
-    {
-     "title": "Watch: The King's Christmas message in full",
-     "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 15:10:04 GMT"
-    },
-    {
-     "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 22:23:34 GMT"
-    },
-    {
-     "title": "Strictly Come Dancing crowns its Christmas champions",
-     "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 18:38:38 GMT"
-    },
-    {
-     "title": "China warns of global economic chaos over US chip law",
-     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 14:01:20 GMT"
     },
     {
      "title": "Harry Potter fans and critics give their verdicts on new TV show",
@@ -35,14 +20,29 @@
      "date": "Fri, 25 Dec 2026 17:42:42 GMT"
     },
     {
+     "title": "Bruce Willis' wife calls for US dementia registry",
+     "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 21:01:04 GMT"
+    },
+    {
+     "title": "Strictly Come Dancing crowns its Christmas champions",
+     "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 18:38:38 GMT"
+    },
+    {
      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
      "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
      "date": "Fri, 25 Dec 2026 15:19:36 GMT"
     },
     {
-     "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-     "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 01:25:04 GMT"
+     "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+     "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 26 Dec 2026 00:07:34 GMT"
+    },
+    {
+     "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+     "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 26 Dec 2026 00:00:29 GMT"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-     "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 22:13:39 +0000"
+     "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+     "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 01:27:27 +0000"
     },
     {
-     "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 21:58:09 +0000"
+     "title": "Israeli military officer tells class to shoot four-year-old children",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 01:08:32 +0000"
     },
     {
-     "title": "UK homeless remain on streets despite PM’s festive pledge",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 20:56:10 +0000"
+     "title": "Iranians mark Christmas amid war and economic hardship",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 01:01:03 +0000"
     },
     {
-     "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 20:51:52 +0000"
+     "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 00:28:49 +0000"
     },
     {
-     "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 20:18:38 +0000"
+     "title": "King Charles warns of technology’s potential for harm in Christmas message",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 00:19:26 +0000"
     },
     {
-     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-     "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 20:12:52 +0000"
+     "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 00:00:00 +0000"
     },
     {
-     "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 19:45:43 +0000"
+     "title": "Pro-unification parties agree to form Northern Cyprus government",
+     "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 23:50:58 +0000"
     },
     {
-     "title": "Israeli strikes leave widespread destruction across Gaza",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 19:15:44 +0000"
+     "title": "AI Disaster Deadlines",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+     "date": "Fri, 25 Dec 2026 23:31:32 +0000"
     }
    ]
   }
