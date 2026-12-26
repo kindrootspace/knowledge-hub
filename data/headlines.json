@@ -1,23 +1,18 @@
 {
- "updated": "2026-12-26 03:01 UTC",
+ "updated": "2026-12-26 10:00 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 26 Dec 2026 02:03:46 GMT"
+     "date": "Sat, 26 Dec 2026 09:35:19 GMT"
     },
     {
-     "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-     "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 15:33:54 GMT"
-    },
-    {
-     "title": "Harry Potter fans and critics give their verdicts on new TV show",
-     "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 17:42:42 GMT"
+     "title": "Unlicensed betting sponsors to be banned from Premier League",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 26 Dec 2026 06:07:10 GMT"
     },
     {
      "title": "Bruce Willis' wife calls for US dementia registry",
@@ -25,24 +20,29 @@
      "date": "Fri, 25 Dec 2026 21:01:04 GMT"
     },
     {
-     "title": "Strictly Come Dancing crowns its Christmas champions",
-     "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 18:38:38 GMT"
+     "title": "Man arrested on suspicion of Christmas Day murder",
+     "link": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 26 Dec 2026 08:08:05 GMT"
     },
     {
-     "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-     "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 25 Dec 2026 15:19:36 GMT"
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 26 Dec 2026 08:34:20 GMT"
     },
     {
-     "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
-     "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 26 Dec 2026 00:07:34 GMT"
+     "title": "Watch: Thousands gather on beaches for Christmas Day swims",
+     "link": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 26 Dec 2026 08:09:46 GMT"
     },
     {
      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
      "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 26 Dec 2026 00:00:29 GMT"
+    },
+    {
+     "title": "Harry Potter fans and critics give their verdicts on new TV show",
+     "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 25 Dec 2026 17:42:42 GMT"
     }
    ]
   },
@@ -95,6 +95,11 @@
    "name": "Guardian World",
    "items": [
     {
+     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "date": "Sat, 26 Dec 2026 07:15:27 GMT"
+    },
+    {
      "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
      "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
      "date": "Wed, 23 Dec 2026 20:55:41 GMT"
@@ -115,30 +120,30 @@
      "date": "Tue, 22 Dec 2026 05:00:56 GMT"
     },
     {
-     "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-     "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-     "date": "Mon, 21 Dec 2026 16:37:32 GMT"
+     "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+     "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+     "date": "Sat, 26 Dec 2026 08:00:17 GMT"
     },
     {
-     "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-     "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-     "date": "Thu, 24 Dec 2026 15:23:55 GMT"
+     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+     "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+     "date": "Sat, 26 Dec 2026 07:27:33 GMT"
     },
     {
-     "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-     "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-     "date": "Wed, 23 Dec 2026 22:46:32 GMT"
-    },
-    {
-     "title": "Six people arrested in Panama over deaths of two American women",
-     "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-     "date": "Wed, 23 Dec 2026 18:40:47 GMT"
+     "title": "At least 14 die in retirement home fire in Brazil",
+     "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+     "date": "Sat, 26 Dec 2026 05:27:33 GMT"
     }
    ]
   },
   {
    "name": "NPR",
    "items": [
+    {
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "date": "Sat, 26 Dec 2026 04:09:57 -0500"
+    },
     {
      "title": "Faith leaders warn AI personhood would harm society",
      "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
@@ -173,11 +178,6 @@
      "title": "How 'love thy neighbor' became a political rallying cry",
      "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
      "date": "Fri, 25 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "Morning news brief",
-     "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-     "date": "Fri, 25 Dec 2026 04:47:36 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-     "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 01:27:27 +0000"
+     "title": "‘Declaration of war’: What’s happening along the Sudan-Ethiopia border?",
+     "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 09:48:32 +0000"
     },
     {
-     "title": "Israeli military officer tells class to shoot four-year-old children",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 01:08:32 +0000"
+     "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+     "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 09:35:41 +0000"
     },
     {
-     "title": "Iranians mark Christmas amid war and economic hardship",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 01:01:03 +0000"
+     "title": "Chad says 56 soldiers killed in Boko Haram attack",
+     "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 09:08:28 +0000"
     },
     {
-     "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 00:28:49 +0000"
+     "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 08:46:41 +0000"
     },
     {
-     "title": "King Charles warns of technology’s potential for harm in Christmas message",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 00:19:26 +0000"
+     "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+     "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 07:55:15 +0000"
     },
     {
-     "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 00:00:00 +0000"
+     "title": "At least 14 people killed in retirement home fire in southern Brazil",
+     "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 07:30:35 +0000"
     },
     {
-     "title": "Pro-unification parties agree to form Northern Cyprus government",
-     "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 23:50:58 +0000"
+     "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 07:22:36 +0000"
     },
     {
-     "title": "AI Disaster Deadlines",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-     "date": "Fri, 25 Dec 2026 23:31:32 +0000"
+     "title": "What the Middle East needs in 2027",
+     "link": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 07:06:49 +0000"
     }
    ]
   }
