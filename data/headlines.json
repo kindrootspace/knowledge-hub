@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-27 00:49 UTC",
+ "updated": "2026-12-27 07:16 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
-     "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 26 Dec 2026 13:35:20 GMT"
+     "title": "England faces more water restrictions this summer unless heavy rain falls",
+     "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 05:08:33 GMT"
     },
     {
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 26 Dec 2026 16:48:08 GMT"
-    },
-    {
-     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "title": "Hezbollah's top military commander killed in Israeli air strike",
      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 27 Dec 2026 00:38:41 GMT"
+     "date": "Sun, 27 Dec 2026 06:48:17 GMT"
+    },
+    {
+     "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 00:40:13 GMT"
+    },
+    {
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 02:07:06 GMT"
+    },
+    {
+     "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 05:20:03 GMT"
     },
     {
      "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
      "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 26 Dec 2026 16:34:51 GMT"
-    },
-    {
-     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 26 Dec 2026 13:05:14 GMT"
-    },
-    {
-     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-     "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 26 Dec 2026 21:21:45 GMT"
     },
     {
      "title": "Rare 'wave clouds' captured along Antrim coast on Christmas Day",
@@ -140,6 +140,11 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+     "date": "Sat, 26 Dec 2026 23:25:20 -0500"
+    },
+    {
      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
      "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
      "date": "Sat, 26 Dec 2026 18:30:51 -0500"
@@ -165,19 +170,14 @@
      "date": "Sat, 26 Dec 2026 06:32:03 -0500"
     },
     {
-     "title": "Ahead of 2028, Vance navigates the VP trap",
-     "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-     "date": "Sat, 26 Dec 2026 05:00:00 -0500"
-    },
-    {
      "title": "How one family went from auto shop owners to environmental campaigners",
      "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
      "date": "Sat, 26 Dec 2026 05:00:00 -0500"
     },
     {
-     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-     "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-     "date": "Sat, 26 Dec 2026 04:09:57 -0500"
+     "title": "Ahead of 2028, Vance navigates the VP trap",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+     "date": "Sat, 26 Dec 2026 05:00:00 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Arab bus driver attacked by group of yeshiva Jews",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-     "date": "Sun, 27 Dec 2026 00:12:17 +0000"
+     "title": "Trump has not lost his power to shape US politics",
+     "link": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 07:04:44 +0000"
     },
     {
-     "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-     "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-     "date": "Sun, 27 Dec 2026 00:00:02 +0000"
+     "title": "One killed as two trains collide in northern Egypt",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 06:59:13 +0000"
     },
     {
-     "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-     "date": "Sun, 27 Dec 2026 00:00:00 +0000"
+     "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+     "link": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 06:58:06 +0000"
     },
     {
-     "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-     "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 23:53:03 +0000"
+     "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 06:03:04 +0000"
     },
     {
-     "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-     "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 23:26:07 +0000"
+     "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 05:06:12 +0000"
     },
     {
-     "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-     "link": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 23:25:44 +0000"
+     "title": "Israel releases footage of deadly airstrike in southern Syria",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 04:11:01 +0000"
     },
     {
-     "title": "How Europe’s security organisation narrowly avoided a breakdown",
-     "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 23:05:52 +0000"
+     "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+     "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 03:55:34 +0000"
     },
     {
-     "title": "Who are Manchester United’s top five January transfer window targets?",
-     "link": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 22:19:57 +0000"
+     "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 03:44:05 +0000"
     }
    ]
   }
