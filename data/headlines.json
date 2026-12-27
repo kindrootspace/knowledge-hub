@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 20:54 UTC",
+ "updated": "2026-12-27 00:49 UTC",
  "sources": [
   {
    "name": "BBC News",
@@ -15,6 +15,11 @@
      "date": "Sat, 26 Dec 2026 16:48:08 GMT"
     },
     {
+     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 00:38:41 GMT"
+    },
+    {
      "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
      "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 26 Dec 2026 16:34:51 GMT"
@@ -25,24 +30,19 @@
      "date": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
+     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 26 Dec 2026 21:21:45 GMT"
+    },
+    {
      "title": "Rare 'wave clouds' captured along Antrim coast on Christmas Day",
      "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 26 Dec 2026 13:18:48 GMT"
     },
     {
-     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-     "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 26 Dec 2026 19:03:59 GMT"
-    },
-    {
-     "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-     "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 26 Dec 2026 16:45:35 GMT"
-    },
-    {
-     "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-     "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 26 Dec 2026 00:00:29 GMT"
+     "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+     "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 26 Dec 2026 23:51:05 GMT"
     }
    ]
   },
@@ -140,6 +140,11 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+     "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+     "date": "Sat, 26 Dec 2026 18:30:51 -0500"
+    },
+    {
      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
      "date": "Sat, 26 Dec 2026 12:13:16 -0500"
@@ -173,11 +178,6 @@
      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
      "date": "Sat, 26 Dec 2026 04:09:57 -0500"
-    },
-    {
-     "title": "Faith leaders warn AI personhood would harm society",
-     "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-     "date": "Fri, 25 Dec 2026 17:23:20 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 20:22:46 +0000"
+     "title": "Arab bus driver attacked by group of yeshiva Jews",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 00:12:17 +0000"
     },
     {
-     "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-     "link": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 19:31:34 +0000"
+     "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+     "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 00:00:02 +0000"
     },
     {
-     "title": "Can the US block China’s access to AI chips?",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 19:04:00 +0000"
+     "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 00:00:00 +0000"
     },
     {
-     "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-     "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 18:44:12 +0000"
+     "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+     "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 23:53:03 +0000"
     },
     {
-     "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-     "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 17:54:47 +0000"
+     "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+     "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 23:26:07 +0000"
     },
     {
-     "title": "Peruvians fight on Christmas Day to settle disputes",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 17:24:30 +0000"
+     "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+     "link": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 23:25:44 +0000"
     },
     {
-     "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 17:05:04 +0000"
+     "title": "How Europe’s security organisation narrowly avoided a breakdown",
+     "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 23:05:52 +0000"
     },
     {
-     "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-     "date": "Sat, 26 Dec 2026 16:55:29 +0000"
+     "title": "Who are Manchester United’s top five January transfer window targets?",
+     "link": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+     "date": "Sat, 26 Dec 2026 22:19:57 +0000"
     }
    ]
   }
