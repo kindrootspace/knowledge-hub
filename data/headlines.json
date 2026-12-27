@@ -1,54 +1,59 @@
 {
- "updated": "2026-12-27 07:16 UTC",
+ "updated": "2026-12-27 14:39 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
+    {
+     "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 12:53:59 GMT"
+    },
+    {
+     "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+     "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 14:00:47 GMT"
+    },
     {
      "title": "England faces more water restrictions this summer unless heavy rain falls",
      "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
      "date": "Sun, 27 Dec 2026 05:08:33 GMT"
     },
     {
-     "title": "Hezbollah's top military commander killed in Israeli air strike",
-     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 27 Dec 2026 06:48:17 GMT"
+     "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+     "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 13:34:38 GMT"
     },
     {
-     "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-     "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 27 Dec 2026 00:40:13 GMT"
+     "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+     "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 12:01:12 GMT"
     },
     {
-     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-     "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 27 Dec 2026 02:07:06 GMT"
-    },
-    {
-     "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-     "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 27 Dec 2026 05:20:03 GMT"
-    },
-    {
-     "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
-     "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 26 Dec 2026 16:34:51 GMT"
-    },
-    {
-     "title": "Rare 'wave clouds' captured along Antrim coast on Christmas Day",
-     "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 26 Dec 2026 13:18:48 GMT"
-    },
-    {
-     "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+     "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
      "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 26 Dec 2026 23:51:05 GMT"
+    },
+    {
+     "title": "Deluxe albums are keeping us hooked - for better or worse",
+     "link": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 07:36:04 GMT"
+    },
+    {
+     "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
+     "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 06:23:46 GMT"
     }
    ]
   },
   {
    "name": "BBC Business",
    "items": [
+    {
+     "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+     "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 27 Dec 2026 14:00:47 GMT"
+    },
     {
      "title": "Boxing Day sales footfall down 11% year on year",
      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
@@ -70,24 +75,19 @@
      "date": "Thu, 24 Dec 2026 15:28:06 GMT"
     },
     {
-     "title": "Sale of Meta smart glasses banned in Netherlands",
-     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 16:40:54 GMT"
-    },
-    {
      "title": "Demand for cash jumps in Canada after cyber-attack warning",
      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 24 Dec 2026 19:16:27 GMT"
     },
     {
+     "title": "Sale of Meta smart glasses banned in Netherlands",
+     "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 16:40:54 GMT"
+    },
+    {
      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 24 Dec 2026 03:20:17 GMT"
-    },
-    {
-     "title": "US and China agree to extend trade truce by six months",
-     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 14:25:11 GMT"
     }
    ]
   },
@@ -97,7 +97,7 @@
     {
      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
      "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-     "date": "Sat, 26 Dec 2026 12:00:22 GMT"
+     "date": "Sun, 27 Dec 2026 11:27:19 GMT"
     },
     {
      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
@@ -140,6 +140,31 @@
    "name": "NPR",
    "items": [
     {
+     "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+     "date": "Sun, 27 Dec 2026 07:00:00 -0500"
+    },
+    {
+     "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+     "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+     "date": "Sun, 27 Dec 2026 05:01:00 -0500"
+    },
+    {
+     "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+     "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+     "date": "Sun, 27 Dec 2026 05:00:00 -0500"
+    },
+    {
+     "title": "The president is now in charge of picking the head of the Copyright Office",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+     "date": "Sun, 27 Dec 2026 05:00:00 -0500"
+    },
+    {
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "date": "Sun, 27 Dec 2026 02:31:29 -0500"
+    },
+    {
      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
      "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
      "date": "Sat, 26 Dec 2026 23:25:20 -0500"
@@ -153,31 +178,6 @@
      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
      "date": "Sat, 26 Dec 2026 12:13:16 -0500"
-    },
-    {
-     "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-     "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-     "date": "Sat, 26 Dec 2026 10:10:21 -0500"
-    },
-    {
-     "title": "Perspective: Another year, another chat with the man in the big red suit",
-     "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-     "date": "Sat, 26 Dec 2026 08:00:00 -0500"
-    },
-    {
-     "title": "Boko Haram attack kills dozens of Chadian soldiers",
-     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-     "date": "Sat, 26 Dec 2026 06:32:03 -0500"
-    },
-    {
-     "title": "How one family went from auto shop owners to environmental campaigners",
-     "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-     "date": "Sat, 26 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "Ahead of 2028, Vance navigates the VP trap",
-     "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-     "date": "Sat, 26 Dec 2026 05:00:00 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Trump has not lost his power to shape US politics",
-     "link": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-     "date": "Sun, 27 Dec 2026 07:04:44 +0000"
+     "title": "Tracking the US warship spotted off Cuba",
+     "link": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 14:02:39 +0000"
     },
     {
-     "title": "One killed as two trains collide in northern Egypt",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
-     "date": "Sun, 27 Dec 2026 06:59:13 +0000"
+     "title": "Israeli forces bombard several areas of southern Syria",
+     "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 13:09:16 +0000"
     },
     {
-     "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
-     "link": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
-     "date": "Sun, 27 Dec 2026 06:58:06 +0000"
+     "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+     "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 13:07:15 +0000"
     },
     {
-     "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
-     "date": "Sun, 27 Dec 2026 06:03:04 +0000"
+     "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+     "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 13:03:18 +0000"
     },
     {
-     "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
-     "date": "Sun, 27 Dec 2026 05:06:12 +0000"
+     "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
+     "link": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 13:00:54 +0000"
     },
     {
-     "title": "Israel releases footage of deadly airstrike in southern Syria",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-     "date": "Sun, 27 Dec 2026 04:11:01 +0000"
+     "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+     "link": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 12:35:57 +0000"
     },
     {
-     "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-     "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
-     "date": "Sun, 27 Dec 2026 03:55:34 +0000"
+     "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+     "link": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 12:13:07 +0000"
     },
     {
-     "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
-     "date": "Sun, 27 Dec 2026 03:44:05 +0000"
+     "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
+     "link": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
+     "date": "Sun, 27 Dec 2026 11:35:26 +0000"
     }
    ]
   }
