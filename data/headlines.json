@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-28 06:35 UTC",
+ "updated": "2026-12-28 17:50 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
+     "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+     "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 28 Dec 2026 16:53:59 GMT"
+    },
+    {
+     "title": "What we know so far about US attack on Cuba",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 28 Dec 2026 16:36:02 GMT"
+    },
+    {
+     "title": "Macron and UN say US strikes on Cuba violated international law",
+     "link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 28 Dec 2026 17:05:14 GMT"
+    },
+    {
+     "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 28 Dec 2026 10:58:53 GMT"
+    },
+    {
      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
      "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 28 Dec 2026 05:25:21 GMT"
-    },
-    {
-     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 28 Dec 2026 04:52:41 GMT"
-    },
-    {
-     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-     "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 27 Dec 2026 23:05:52 GMT"
+     "date": "Mon, 28 Dec 2026 09:09:15 GMT"
     },
     {
      "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
      "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 28 Dec 2026 03:49:15 GMT"
-    },
-    {
-     "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
-     "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 27 Dec 2026 23:45:03 GMT"
-    },
-    {
-     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-     "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 28 Dec 2026 03:37:58 GMT"
-    },
-    {
-     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-     "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-     "date": "Sun, 27 Dec 2026 19:07:14 GMT"
+     "date": "Mon, 28 Dec 2026 14:56:00 GMT"
     },
     {
      "title": "Public sector workers can't afford pay cuts, TUC leader warns",
      "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
      "date": "Mon, 28 Dec 2026 04:29:56 GMT"
+    },
+    {
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 28 Dec 2026 03:37:58 GMT"
     }
    ]
   },
@@ -50,9 +50,14 @@
    "name": "BBC Business",
    "items": [
     {
+     "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+     "date": "Mon, 28 Dec 2026 09:25:52 GMT"
+    },
+    {
      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "date": "Mon, 28 Dec 2026 04:52:41 GMT"
+     "date": "Mon, 28 Dec 2026 08:29:23 GMT"
     },
     {
      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -83,17 +88,17 @@
      "title": "Record rush to court before no-fault evictions ended",
      "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
      "date": "Sun, 27 Dec 2026 08:03:38 GMT"
-    },
-    {
-     "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-     "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 15:28:06 GMT"
     }
    ]
   },
   {
    "name": "Guardian World",
    "items": [
+    {
+     "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+     "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+     "date": "Mon, 28 Dec 2026 13:00:20 GMT"
+    },
     {
      "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
      "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
@@ -115,24 +120,19 @@
      "date": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
-     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-     "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-     "date": "Wed, 23 Dec 2026 20:55:41 GMT"
+     "title": "Why has the US attacked Cuba, and what might happen next?",
+     "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+     "date": "Mon, 28 Dec 2026 16:58:45 GMT"
     },
     {
-     "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-     "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-     "date": "Sun, 27 Dec 2026 21:47:29 GMT"
+     "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+     "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+     "date": "Mon, 28 Dec 2026 16:52:09 GMT"
     },
     {
-     "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-     "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-     "date": "Sat, 26 Dec 2026 11:00:21 GMT"
-    },
-    {
-     "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-     "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-     "date": "Sat, 26 Dec 2026 08:00:17 GMT"
+     "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
+     "link": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+     "date": "Mon, 28 Dec 2026 15:54:02 GMT"
     }
    ]
   },
@@ -140,44 +140,44 @@
    "name": "NPR",
    "items": [
     {
-     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-     "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-     "date": "Mon, 28 Dec 2026 01:31:56 -0500"
+     "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+     "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+     "date": "Mon, 28 Dec 2026 11:42:44 -0500"
     },
     {
-     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-     "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-     "date": "Sun, 27 Dec 2026 16:12:10 -0500"
+     "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+     "date": "Mon, 28 Dec 2026 10:00:24 -0500"
     },
     {
-     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-     "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-     "date": "Sun, 27 Dec 2026 14:07:38 -0500"
+     "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+     "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+     "date": "Mon, 28 Dec 2026 07:24:34 -0500"
     },
     {
-     "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-     "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-     "date": "Sun, 27 Dec 2026 09:56:47 -0500"
+     "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+     "date": "Mon, 28 Dec 2026 06:48:20 -0500"
     },
     {
-     "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-     "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-     "date": "Sun, 27 Dec 2026 07:00:00 -0500"
+     "title": "Remembering the actors, writers and artists we lost in 2026",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+     "date": "Mon, 28 Dec 2026 06:00:00 -0500"
     },
     {
-     "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-     "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-     "date": "Sun, 27 Dec 2026 05:01:00 -0500"
+     "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+     "date": "Mon, 28 Dec 2026 05:00:00 -0500"
     },
     {
-     "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-     "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-     "date": "Sun, 27 Dec 2026 05:00:00 -0500"
+     "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+     "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+     "date": "Mon, 28 Dec 2026 05:00:00 -0500"
     },
     {
-     "title": "The president is now in charge of picking the head of the Copyright Office",
-     "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-     "date": "Sun, 27 Dec 2026 05:00:00 -0500"
+     "title": "Crime keeps falling. Researchers are studying ways to keep it that way",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
+     "date": "Mon, 28 Dec 2026 05:00:00 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Red rebellion: Fans protest as United climb off bottom of table",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
-     "date": "Mon, 28 Dec 2026 05:19:36 +0000"
+     "title": "Major airlines halt flights to Cuba after US air strikes",
+     "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+     "date": "Mon, 28 Dec 2026 17:12:17 +0000"
     },
     {
-     "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-     "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-     "date": "Mon, 28 Dec 2026 03:55:21 +0000"
+     "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+     "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+     "date": "Mon, 28 Dec 2026 17:00:00 +0000"
     },
     {
-     "title": "Japan executes two death-row inmates, local media report",
-     "link": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
-     "date": "Mon, 28 Dec 2026 03:41:31 +0000"
+     "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+     "link": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
+     "date": "Mon, 28 Dec 2026 16:58:49 +0000"
     },
     {
-     "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-     "link": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-     "date": "Mon, 28 Dec 2026 03:36:30 +0000"
+     "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+     "link": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+     "date": "Mon, 28 Dec 2026 16:53:12 +0000"
     },
     {
-     "title": "Three explosions in Beirut’s southern suburbs",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-     "date": "Mon, 28 Dec 2026 02:16:37 +0000"
+     "title": "Cuba is forced to fight on two fronts",
+     "link": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
+     "date": "Mon, 28 Dec 2026 16:47:59 +0000"
     },
     {
-     "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-     "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-     "date": "Mon, 28 Dec 2026 02:04:35 +0000"
+     "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
+     "date": "Mon, 28 Dec 2026 16:45:53 +0000"
     },
     {
-     "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-     "date": "Mon, 28 Dec 2026 02:00:39 +0000"
+     "title": "US Congress reacts to Trump’s military attack on Cuba",
+     "link": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+     "date": "Mon, 28 Dec 2026 16:39:37 +0000"
     },
     {
-     "title": "Three blasts rock Lebanon’s Beirut suburbs",
-     "link": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-     "date": "Mon, 28 Dec 2026 01:52:16 +0000"
+     "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+     "link": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+     "date": "Mon, 28 Dec 2026 16:35:06 +0000"
     }
    ]
   }
