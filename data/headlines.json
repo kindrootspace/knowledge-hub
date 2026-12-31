@@ -1,18 +1,13 @@
 {
- "updated": "2026-12-31 10:56 UTC",
+ "updated": "2026-12-31 18:46 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-     "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 30 Dec 2026 23:56:58 GMT"
-    },
-    {
-     "title": "Dozens feared dead after avalanche buries Kashmir village",
+     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 10:33:42 GMT"
+     "date": "Thu, 31 Dec 2026 17:53:40 GMT"
     },
     {
      "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -25,30 +20,45 @@
      "date": "Thu, 31 Dec 2026 08:35:33 GMT"
     },
     {
-     "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
-     "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 04:15:32 GMT"
-    },
-    {
      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 31 Dec 2026 10:11:44 GMT"
     },
     {
-     "title": "The dogs that survived a house of 'horror' and found loving homes",
-     "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 00:03:27 GMT"
+     "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+     "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 12:34:04 GMT"
     },
     {
-     "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-     "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 00:10:50 GMT"
+     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 12:33:17 GMT"
+    },
+    {
+     "title": "Mother found dead at Dulwich home helped women flee violence, family say",
+     "link": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 15:45:42 GMT"
+    },
+    {
+     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 14:55:56 GMT"
     }
    ]
   },
   {
    "name": "BBC Business",
    "items": [
+    {
+     "title": "Why has the US banned Chinese cars?",
+     "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 15:16:36 GMT"
+    },
+    {
+     "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+     "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 12:06:55 GMT"
+    },
     {
      "title": "Household energy bills forecast to fall in spring - but by just 1%",
      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
@@ -65,19 +75,9 @@
      "date": "Thu, 31 Dec 2026 08:11:04 GMT"
     },
     {
-     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-     "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 30 Dec 2026 16:27:31 GMT"
-    },
-    {
      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 31 Dec 2026 00:07:05 GMT"
-    },
-    {
-     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 01:52:39 GMT"
     },
     {
      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -85,9 +85,9 @@
      "date": "Wed, 30 Dec 2026 15:32:19 GMT"
     },
     {
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 30 Dec 2026 10:47:35 GMT"
+     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 01:52:39 GMT"
     }
    ]
   },
@@ -120,19 +120,19 @@
      "date": "Sun, 27 Dec 2026 16:48:23 GMT"
     },
     {
+     "title": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
+     "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+     "date": "Thu, 31 Dec 2026 18:24:38 GMT"
+    },
+    {
+     "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+     "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+     "date": "Thu, 31 Dec 2026 11:00:49 GMT"
+    },
+    {
      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
      "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
      "date": "Thu, 31 Dec 2026 04:49:39 GMT"
-    },
-    {
-     "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
-     "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-     "date": "Wed, 30 Dec 2026 22:27:55 GMT"
-    },
-    {
-     "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-     "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-     "date": "Wed, 30 Dec 2026 19:58:33 GMT"
     }
    ]
   },
@@ -140,13 +140,33 @@
    "name": "NPR",
    "items": [
     {
-     "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-     "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-     "date": "Thu, 31 Dec 2026 05:00:00 -0500"
+     "title": "2026 was the year that AI became impossible to ignore",
+     "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+     "date": "Thu, 31 Dec 2026 12:31:03 -0500"
+    },
+    {
+     "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+     "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+     "date": "Thu, 31 Dec 2026 12:24:51 -0500"
+    },
+    {
+     "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+     "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+     "date": "Thu, 31 Dec 2026 07:23:21 -0500"
+    },
+    {
+     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+     "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+     "date": "Thu, 31 Dec 2026 06:13:35 -0500"
     },
     {
      "title": "4 tiny tweaks to help you get back into an old hobby",
      "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+     "date": "Thu, 31 Dec 2026 05:00:00 -0500"
+    },
+    {
+     "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+     "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
      "date": "Thu, 31 Dec 2026 05:00:00 -0500"
     },
     {
@@ -158,26 +178,6 @@
      "title": "Morning news brief",
      "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
      "date": "Thu, 31 Dec 2026 04:48:34 -0500"
-    },
-    {
-     "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-     "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-     "date": "Wed, 30 Dec 2026 17:44:09 -0500"
-    },
-    {
-     "title": "California will ring in the New Year with heavy rain and snow",
-     "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
-     "date": "Wed, 30 Dec 2026 14:57:31 -0500"
-    },
-    {
-     "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-     "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-     "date": "Wed, 30 Dec 2026 12:31:40 -0500"
-    },
-    {
-     "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-     "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-     "date": "Wed, 30 Dec 2026 12:16:54 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 09:56:24 +0000"
+     "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+     "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+     "date": "Thu, 31 Dec 2026 18:20:35 +0000"
+    },
+    {
+     "title": "Cuba deploys military vehicle in Havana after US strike",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+     "date": "Thu, 31 Dec 2026 18:16:35 +0000"
+    },
+    {
+     "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+     "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+     "date": "Thu, 31 Dec 2026 18:13:52 +0000"
+    },
+    {
+     "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+     "link": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+     "date": "Thu, 31 Dec 2026 18:01:29 +0000"
+    },
+    {
+     "title": "2026 in review: Wars, elections and the year’s biggest stories",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+     "date": "Thu, 31 Dec 2026 17:06:28 +0000"
     },
     {
      "title": "What’s next for the global economy in 2027?",
      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 09:56:11 +0000"
+     "date": "Thu, 31 Dec 2026 17:00:00 +0000"
     },
     {
-     "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 09:51:41 +0000"
+     "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+     "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+     "date": "Thu, 31 Dec 2026 16:58:52 +0000"
     },
     {
-     "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
-     "link": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 09:50:37 +0000"
-    },
-    {
-     "title": "Guatemala receives final US deportees as 73,000 return in 2026",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 09:14:17 +0000"
-    },
-    {
-     "title": "LIVE: At least 28 people dead as avalanche hits India-administered Kashmir",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 09:03:59 +0000"
-    },
-    {
-     "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-     "link": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 08:39:21 +0000"
-    },
-    {
-     "title": "Hezbollah protesters block roads near Lebanon’s central bank",
-     "link": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 08:36:54 +0000"
+     "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+     "link": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
+     "date": "Thu, 31 Dec 2026 16:33:09 +0000"
     }
    ]
   },
