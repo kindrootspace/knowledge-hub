@@ -1,54 +1,59 @@
 {
- "updated": "2027-01-01 08:20 UTC",
+ "updated": "2027-01-01 17:25 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-     "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 22:01:34 GMT"
-    },
-    {
-     "title": "Energy bills rise for millions as new price cap kicks in",
+     "title": "Energy bills rise for millions as price cap jumps by 26%",
      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 00:03:35 GMT"
+     "date": "Fri, 01 Jan 2027 10:43:50 GMT"
     },
     {
-     "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
-     "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 06:56:01 GMT"
+     "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+     "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 17:12:38 GMT"
     },
     {
-     "title": "Two arrested after man dies in Slough triple stabbing",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 06:39:10 GMT"
+     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+     "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 13:10:09 GMT"
     },
     {
-     "title": "Lifelong smoking ban for under-18s starts in UK",
-     "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 00:03:29 GMT"
+     "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+     "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 14:22:43 GMT"
     },
     {
-     "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-     "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 02:07:11 GMT"
+     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+     "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 15:21:46 GMT"
     },
     {
-     "title": "US raises tariffs on Canadian vehicles in trade war escalation",
-     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 04:10:27 GMT"
+     "title": "In pictures: World rings in new year with spectacular celebrations",
+     "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 11:47:07 GMT"
     },
     {
-     "title": "Child killer Mary Bell has died",
-     "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 21:54:34 GMT"
+     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 16:22:45 GMT"
+    },
+    {
+     "title": "Teen dies after car carrying seven people crashes",
+     "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 12:26:53 GMT"
     }
    ]
   },
   {
    "name": "BBC Business",
    "items": [
+    {
+     "title": "Energy bills rise for millions as price cap jumps by 26%",
+     "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 10:43:50 GMT"
+    },
     {
      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
@@ -63,11 +68,6 @@
      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
      "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 31 Dec 2026 12:06:55 GMT"
-    },
-    {
-     "title": "Household energy bills forecast to fall in spring - but by just 1%",
-     "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 09:21:59 GMT"
     },
     {
      "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -85,15 +85,20 @@
      "date": "Thu, 31 Dec 2026 00:07:05 GMT"
     },
     {
-     "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-     "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 30 Dec 2026 15:32:19 GMT"
+     "title": "Household energy bills forecast to fall in spring - but by just 1%",
+     "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 09:21:59 GMT"
     }
    ]
   },
   {
    "name": "Guardian World",
    "items": [
+    {
+     "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+     "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+     "date": "Fri, 01 Jan 2027 15:49:49 GMT"
+    },
     {
      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
      "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
@@ -115,24 +120,19 @@
      "date": "Mon, 28 Dec 2026 05:00:10 GMT"
     },
     {
-     "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-     "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-     "date": "Sun, 27 Dec 2026 16:48:23 GMT"
+     "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+     "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+     "date": "Fri, 01 Jan 2027 14:59:02 GMT"
+    },
+    {
+     "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+     "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+     "date": "Fri, 01 Jan 2027 13:24:26 GMT"
     },
     {
      "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
      "date": "Fri, 01 Jan 2027 01:02:27 GMT"
-    },
-    {
-     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-     "date": "Thu, 31 Dec 2026 23:20:27 GMT"
-    },
-    {
-     "title": "Trump says US working to get stranded Americans out of Cuba",
-     "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-     "date": "Thu, 31 Dec 2026 20:27:00 GMT"
     }
    ]
   },
@@ -140,44 +140,44 @@
    "name": "NPR",
    "items": [
     {
+     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+     "date": "Fri, 01 Jan 2027 12:24:12 -0500"
+    },
+    {
+     "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+     "date": "Fri, 01 Jan 2027 09:44:40 -0500"
+    },
+    {
+     "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+     "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+     "date": "Fri, 01 Jan 2027 07:23:19 -0500"
+    },
+    {
+     "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+     "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+     "date": "Fri, 01 Jan 2027 06:50:49 -0500"
+    },
+    {
+     "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+     "date": "Fri, 01 Jan 2027 04:17:40 -0500"
+    },
+    {
+     "title": "New year, new chapter",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+     "date": "Fri, 01 Jan 2027 04:17:05 -0500"
+    },
+    {
+     "title": "Morning news brief",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+     "date": "Fri, 01 Jan 2027 04:03:42 -0500"
+    },
+    {
      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
      "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
      "date": "Fri, 01 Jan 2027 00:22:10 -0500"
-    },
-    {
-     "title": "The year ahead: What the world can expect in 2027",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-     "date": "Fri, 01 Jan 2027 00:00:00 -0500"
-    },
-    {
-     "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-     "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-     "date": "Thu, 31 Dec 2026 18:16:36 -0500"
-    },
-    {
-     "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
-     "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
-     "date": "Thu, 31 Dec 2026 17:52:55 -0500"
-    },
-    {
-     "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-     "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
-     "date": "Thu, 31 Dec 2026 17:50:49 -0500"
-    },
-    {
-     "title": "2026 was the year that AI became impossible to ignore",
-     "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-     "date": "Thu, 31 Dec 2026 12:31:03 -0500"
-    },
-    {
-     "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-     "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-     "date": "Thu, 31 Dec 2026 12:24:51 -0500"
-    },
-    {
-     "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-     "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-     "date": "Thu, 31 Dec 2026 07:23:21 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Iran to host foreign ministers of five nations for regional security talks",
-     "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 08:07:19 +0000"
+     "title": "Israeli tanks advance in southern Syria on first day of 2027",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 16:47:45 +0000"
     },
     {
-     "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-     "link": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 07:19:03 +0000"
+     "title": "Chinese astronauts ring in 2027 from orbit",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 16:30:47 +0000"
     },
     {
-     "title": "Eisenkot is carrying on Netanyahu’s settlement project",
-     "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 07:10:41 +0000"
+     "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+     "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 16:00:13 +0000"
     },
     {
-     "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-     "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 07:10:27 +0000"
+     "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+     "link": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 15:48:31 +0000"
     },
     {
-     "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 07:08:24 +0000"
+     "title": "Kashmiri man mourns 28 family members killed in avalanche",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 15:42:13 +0000"
     },
     {
-     "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
-     "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 07:06:38 +0000"
+     "title": "Cuba’s Castro makes first address since US attack",
+     "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 15:30:23 +0000"
     },
     {
-     "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-     "link": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 07:04:16 +0000"
+     "title": "Tens of thousands rally in Istanbul in support of Palestine",
+     "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 15:14:24 +0000"
     },
     {
-     "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 06:48:22 +0000"
+     "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 14:57:25 +0000"
     }
    ]
   },
