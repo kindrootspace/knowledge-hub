@@ -1,48 +1,48 @@
 {
- "updated": "2027-01-01 17:25 UTC",
+ "updated": "2027-01-01 23:39 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
+    {
+     "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 23:06:33 GMT"
+    },
+    {
+     "title": "Storm Eric brings snow and ice for parts of the UK",
+     "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 19:31:21 GMT"
+    },
     {
      "title": "Energy bills rise for millions as price cap jumps by 26%",
      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
      "date": "Fri, 01 Jan 2027 10:43:50 GMT"
     },
     {
-     "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+     "title": "Inside the Havana shipyard targeted by US strikes",
      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
      "date": "Fri, 01 Jan 2027 17:12:38 GMT"
     },
     {
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 18:18:02 GMT"
+    },
+    {
      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 13:10:09 GMT"
+     "date": "Fri, 01 Jan 2027 17:37:50 GMT"
     },
     {
-     "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+     "title": "Nigel Farage marries long-term partner Laure Ferrari",
+     "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 19:33:30 GMT"
+    },
+    {
+     "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
      "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 14:22:43 GMT"
-    },
-    {
-     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-     "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 15:21:46 GMT"
-    },
-    {
-     "title": "In pictures: World rings in new year with spectacular celebrations",
-     "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 11:47:07 GMT"
-    },
-    {
-     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 16:22:45 GMT"
-    },
-    {
-     "title": "Teen dies after car carrying seven people crashes",
-     "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 12:26:53 GMT"
+     "date": "Fri, 01 Jan 2027 21:47:59 GMT"
     }
    ]
   },
@@ -122,7 +122,7 @@
     {
      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
      "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-     "date": "Fri, 01 Jan 2027 14:59:02 GMT"
+     "date": "Fri, 01 Jan 2027 14:59:01 GMT"
     },
     {
      "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Israeli tanks advance in southern Syria on first day of 2027",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 16:47:45 +0000"
+     "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+     "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 23:14:56 +0000"
     },
     {
-     "title": "Chinese astronauts ring in 2027 from orbit",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 16:30:47 +0000"
+     "title": "UK migrant crossings fall to lowest level in six years in 2026",
+     "link": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 22:52:42 +0000"
     },
     {
-     "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-     "link": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 16:00:13 +0000"
+     "title": "Did Iran supply Cuba with drones? What we know about US claims",
+     "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 22:32:50 +0000"
     },
     {
-     "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-     "link": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 15:48:31 +0000"
+     "title": "Several injured after truck explodes in New York",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 21:49:52 +0000"
     },
     {
-     "title": "Kashmiri man mourns 28 family members killed in avalanche",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 15:42:13 +0000"
+     "title": "New year storm hits California",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 21:46:06 +0000"
     },
     {
-     "title": "Cuba’s Castro makes first address since US attack",
-     "link": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 15:30:23 +0000"
+     "title": "French police investigate new year explosion that injured dozens",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 21:27:54 +0000"
     },
     {
-     "title": "Tens of thousands rally in Istanbul in support of Palestine",
-     "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 15:14:24 +0000"
+     "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 20:41:10 +0000"
     },
     {
-     "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 14:57:25 +0000"
+     "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+     "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 20:18:34 +0000"
     }
    ]
   },
