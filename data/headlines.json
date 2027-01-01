@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 00:36 UTC",
+ "updated": "2027-01-01 08:20 UTC",
  "sources": [
   {
    "name": "BBC News",
@@ -15,19 +15,14 @@
      "date": "Fri, 01 Jan 2027 00:03:35 GMT"
     },
     {
-     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 17:53:40 GMT"
+     "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+     "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 06:56:01 GMT"
     },
     {
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 23:49:15 GMT"
-    },
-    {
-     "title": "Child killer Mary Bell has died",
-     "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 21:54:34 GMT"
+     "title": "Two arrested after man dies in Slough triple stabbing",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 06:39:10 GMT"
     },
     {
      "title": "Lifelong smoking ban for under-18s starts in UK",
@@ -35,20 +30,30 @@
      "date": "Fri, 01 Jan 2027 00:03:29 GMT"
     },
     {
-     "title": "'This is no way to live': Cubans call for change after US strikes",
-     "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 17:51:20 GMT"
+     "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+     "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 02:07:11 GMT"
     },
     {
-     "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-     "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 12:34:04 GMT"
+     "title": "US raises tariffs on Canadian vehicles in trade war escalation",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 04:10:27 GMT"
+    },
+    {
+     "title": "Child killer Mary Bell has died",
+     "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 21:54:34 GMT"
     }
    ]
   },
   {
    "name": "BBC Business",
    "items": [
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 04:10:27 GMT"
+    },
     {
      "title": "Why has the US banned Chinese cars?",
      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
@@ -83,11 +88,6 @@
      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
      "date": "Wed, 30 Dec 2026 15:32:19 GMT"
-    },
-    {
-     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 01:52:39 GMT"
     }
    ]
   },
@@ -120,6 +120,11 @@
      "date": "Sun, 27 Dec 2026 16:48:23 GMT"
     },
     {
+     "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+     "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+     "date": "Fri, 01 Jan 2027 01:02:27 GMT"
+    },
+    {
      "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
      "date": "Thu, 31 Dec 2026 23:20:27 GMT"
@@ -128,17 +133,22 @@
      "title": "Trump says US working to get stranded Americans out of Cuba",
      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
      "date": "Thu, 31 Dec 2026 20:27:00 GMT"
-    },
-    {
-     "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-     "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-     "date": "Thu, 31 Dec 2026 18:24:38 GMT"
     }
    ]
   },
   {
    "name": "NPR",
    "items": [
+    {
+     "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+     "date": "Fri, 01 Jan 2027 00:22:10 -0500"
+    },
+    {
+     "title": "The year ahead: What the world can expect in 2027",
+     "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+     "date": "Fri, 01 Jan 2027 00:00:00 -0500"
+    },
     {
      "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
      "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
@@ -168,16 +178,6 @@
      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
      "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
      "date": "Thu, 31 Dec 2026 07:23:21 -0500"
-    },
-    {
-     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-     "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-     "date": "Thu, 31 Dec 2026 06:13:35 -0500"
-    },
-    {
-     "title": "4 tiny tweaks to help you get back into an old hobby",
-     "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
-     "date": "Thu, 31 Dec 2026 05:00:00 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-     "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 00:17:15 +0000"
+     "title": "Iran to host foreign ministers of five nations for regional security talks",
+     "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 08:07:19 +0000"
     },
     {
-     "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-     "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 00:16:17 +0000"
+     "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+     "link": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 07:19:03 +0000"
     },
     {
-     "title": "Danes brave icy North Sea for New Year’s Eve swim",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 00:06:57 +0000"
+     "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+     "link": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 07:10:41 +0000"
     },
     {
-     "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
-     "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-     "date": "Fri, 01 Jan 2027 00:00:00 +0000"
+     "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+     "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 07:10:27 +0000"
     },
     {
-     "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-     "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 23:47:25 +0000"
+     "title": "Nigerian capital welcomes 2027 with first New Year fireworks",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 07:08:24 +0000"
     },
     {
-     "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
-     "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 23:45:46 +0000"
+     "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+     "link": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 07:06:38 +0000"
     },
     {
-     "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-     "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 22:27:48 +0000"
+     "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+     "link": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 07:04:16 +0000"
     },
     {
-     "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 21:17:56 +0000"
+     "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 06:48:22 +0000"
     }
    ]
   },
