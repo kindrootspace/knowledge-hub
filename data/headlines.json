@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-31 18:46 UTC",
+ "updated": "2027-01-01 00:36 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
+    {
+     "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+     "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 22:01:34 GMT"
+    },
+    {
+     "title": "Energy bills rise for millions as new price cap kicks in",
+     "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 00:03:35 GMT"
+    },
     {
      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 31 Dec 2026 17:53:40 GMT"
     },
     {
-     "title": "Trump signs legislation to ban Chinese cars from US market",
-     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 07:20:23 GMT"
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 23:49:15 GMT"
     },
     {
-     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-     "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 08:35:33 GMT"
+     "title": "Child killer Mary Bell has died",
+     "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 21:54:34 GMT"
     },
     {
-     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-     "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 10:11:44 GMT"
+     "title": "Lifelong smoking ban for under-18s starts in UK",
+     "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 01 Jan 2027 00:03:29 GMT"
+    },
+    {
+     "title": "'This is no way to live': Cubans call for change after US strikes",
+     "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 31 Dec 2026 17:51:20 GMT"
     },
     {
      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 31 Dec 2026 12:34:04 GMT"
-    },
-    {
-     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-     "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 12:33:17 GMT"
-    },
-    {
-     "title": "Mother found dead at Dulwich home helped women flee violence, family say",
-     "link": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 15:45:42 GMT"
-    },
-    {
-     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 14:55:56 GMT"
     }
    ]
   },
@@ -120,25 +120,40 @@
      "date": "Sun, 27 Dec 2026 16:48:23 GMT"
     },
     {
-     "title": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "date": "Thu, 31 Dec 2026 23:20:27 GMT"
+    },
+    {
+     "title": "Trump says US working to get stranded Americans out of Cuba",
+     "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+     "date": "Thu, 31 Dec 2026 20:27:00 GMT"
+    },
+    {
+     "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
      "date": "Thu, 31 Dec 2026 18:24:38 GMT"
-    },
-    {
-     "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-     "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-     "date": "Thu, 31 Dec 2026 11:00:49 GMT"
-    },
-    {
-     "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
-     "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-     "date": "Thu, 31 Dec 2026 04:49:39 GMT"
     }
    ]
   },
   {
    "name": "NPR",
    "items": [
+    {
+     "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+     "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+     "date": "Thu, 31 Dec 2026 18:16:36 -0500"
+    },
+    {
+     "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+     "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+     "date": "Thu, 31 Dec 2026 17:52:55 -0500"
+    },
+    {
+     "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+     "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+     "date": "Thu, 31 Dec 2026 17:50:49 -0500"
+    },
     {
      "title": "2026 was the year that AI became impossible to ignore",
      "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
@@ -163,21 +178,6 @@
      "title": "4 tiny tweaks to help you get back into an old hobby",
      "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
      "date": "Thu, 31 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
-     "link": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
-     "date": "Thu, 31 Dec 2026 05:00:00 -0500"
-    },
-    {
-     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-     "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-     "date": "Thu, 31 Dec 2026 04:56:52 -0500"
-    },
-    {
-     "title": "Morning news brief",
-     "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
-     "date": "Thu, 31 Dec 2026 04:48:34 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-     "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 18:20:35 +0000"
+     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+     "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 00:17:15 +0000"
     },
     {
-     "title": "Cuba deploys military vehicle in Havana after US strike",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 18:16:35 +0000"
+     "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+     "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 00:16:17 +0000"
     },
     {
-     "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-     "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 18:13:52 +0000"
+     "title": "Danes brave icy North Sea for New Year’s Eve swim",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 00:06:57 +0000"
     },
     {
-     "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-     "link": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 18:01:29 +0000"
+     "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+     "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+     "date": "Fri, 01 Jan 2027 00:00:00 +0000"
     },
     {
-     "title": "2026 in review: Wars, elections and the year’s biggest stories",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 17:06:28 +0000"
+     "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+     "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+     "date": "Thu, 31 Dec 2026 23:47:25 +0000"
     },
     {
-     "title": "What’s next for the global economy in 2027?",
-     "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 17:00:00 +0000"
+     "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+     "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+     "date": "Thu, 31 Dec 2026 23:45:46 +0000"
     },
     {
-     "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-     "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 16:58:52 +0000"
+     "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+     "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+     "date": "Thu, 31 Dec 2026 22:27:48 +0000"
     },
     {
-     "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-     "link": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-     "date": "Thu, 31 Dec 2026 16:33:09 +0000"
+     "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+     "date": "Thu, 31 Dec 2026 21:17:56 +0000"
     }
    ]
   },
