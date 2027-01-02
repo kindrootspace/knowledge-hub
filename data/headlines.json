@@ -1,36 +1,36 @@
 {
- "updated": "2027-01-02 06:18 UTC",
+ "updated": "2027-01-02 14:29 UTC",
  "sources": [
   {
    "name": "BBC News",
    "items": [
     {
-     "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-     "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 02 Jan 2027 03:28:53 GMT"
+     "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+     "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 02 Jan 2027 13:33:15 GMT"
+    },
+    {
+     "title": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
+     "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 02 Jan 2027 11:15:04 GMT"
     },
     {
      "title": "What we know about US and Israel's latest strikes on Iran",
      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 02 Jan 2027 03:30:48 GMT"
+     "date": "Sat, 02 Jan 2027 14:05:09 GMT"
     },
     {
-     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-     "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 23:42:46 GMT"
+     "title": "Middle East conflict could tip world closer to recession, economist warns",
+     "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 02 Jan 2027 10:51:56 GMT"
     },
     {
-     "title": "We're hearing sirens and seeing flares: BBC reporter in Jerusalem",
-     "link": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 02 Jan 2027 05:01:01 GMT"
+     "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+     "link": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 02 Jan 2027 12:55:59 GMT"
     },
     {
-     "title": "Storm Eric brings snow and ice for parts of the UK",
-     "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 02 Jan 2027 03:28:08 GMT"
-    },
-    {
-     "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+     "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 02 Jan 2027 06:01:22 GMT"
     },
@@ -40,15 +40,25 @@
      "date": "Sat, 02 Jan 2027 05:27:29 GMT"
     },
     {
-     "title": "Inside the Havana shipyard targeted by US strikes",
-     "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 01 Jan 2027 17:12:38 GMT"
+     "title": "I kept my new year's resolution all year - here's how I did it",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 02 Jan 2027 01:12:28 GMT"
     }
    ]
   },
   {
    "name": "BBC Business",
    "items": [
+    {
+     "title": "Middle East conflict could tip world closer to recession, economist warns",
+     "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 02 Jan 2027 10:51:56 GMT"
+    },
+    {
+     "title": "How Pepsi lost its fizz in the soda wars",
+     "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 02 Jan 2027 01:07:52 GMT"
+    },
     {
      "title": "Energy bills rise for millions as price cap jumps by 26%",
      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
@@ -75,19 +85,9 @@
      "date": "Thu, 31 Dec 2026 07:20:23 GMT"
     },
     {
-     "title": "Bet365 boss gets £276m payout but profits fall",
-     "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 08:11:04 GMT"
-    },
-    {
      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 31 Dec 2026 00:07:05 GMT"
-    },
-    {
-     "title": "Household energy bills forecast to fall in spring - but by just 1%",
-     "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 31 Dec 2026 09:21:59 GMT"
     }
    ]
   },
@@ -120,6 +120,11 @@
      "date": "Mon, 28 Dec 2026 05:00:10 GMT"
     },
     {
+     "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+     "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+     "date": "Sat, 02 Jan 2027 09:01:35 GMT"
+    },
+    {
      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
      "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
      "date": "Sat, 02 Jan 2027 02:24:40 GMT"
@@ -128,17 +133,27 @@
      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
      "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
      "date": "Fri, 01 Jan 2027 14:59:01 GMT"
-    },
-    {
-     "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-     "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
-     "date": "Fri, 01 Jan 2027 13:24:26 GMT"
     }
    ]
   },
   {
    "name": "NPR",
    "items": [
+    {
+     "title": "Trump holds news conference on renewed attacks on Iran",
+     "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+     "date": "Sat, 02 Jan 2027 08:06:16 -0500"
+    },
+    {
+     "title": "What to do if you're having trouble getting your estrogen patch",
+     "link": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+     "date": "Sat, 02 Jan 2027 05:00:00 -0500"
+    },
+    {
+     "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+     "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+     "date": "Sat, 02 Jan 2027 05:00:00 -0500"
+    },
     {
      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
      "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
@@ -163,21 +178,6 @@
      "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
      "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
      "date": "Fri, 01 Jan 2027 09:44:40 -0500"
-    },
-    {
-     "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-     "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-     "date": "Fri, 01 Jan 2027 07:23:19 -0500"
-    },
-    {
-     "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-     "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-     "date": "Fri, 01 Jan 2027 06:50:49 -0500"
-    },
-    {
-     "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-     "date": "Fri, 01 Jan 2027 04:17:40 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "Why did Trump attack Iran now?",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 05:47:36 +0000"
+     "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+     "link": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 14:01:19 +0000"
     },
     {
-     "title": "Lamine Yamal available for Barcelona derby after month out with injury",
-     "link": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 05:37:43 +0000"
+     "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 13:24:32 +0000"
     },
     {
-     "title": "US and Israel attack Iran again: What we know so far",
-     "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 04:35:53 +0000"
+     "title": "How Trump calculated it was time to launch strikes against Iran again",
+     "link": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 13:10:36 +0000"
     },
     {
-     "title": "Eyewitness captures moment US-Israel strike hits Iran",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 04:03:12 +0000"
+     "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+     "link": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 12:39:03 +0000"
     },
     {
-     "title": "US-Israel strikes target Iran’s supreme leader and other officials",
-     "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 03:52:07 +0000"
+     "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+     "link": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 12:36:43 +0000"
     },
     {
-     "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 02:47:19 +0000"
+     "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+     "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 12:08:01 +0000"
     },
     {
-     "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-     "link": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 02:43:38 +0000"
+     "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 11:54:55 +0000"
     },
     {
-     "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-     "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 02:06:00 +0000"
+     "title": "Iran’s top security official vows retaliation",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 11:38:43 +0000"
     }
    ]
   },
