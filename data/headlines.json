@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 14:29 UTC",
+ "updated": "2027-01-02 20:00 UTC",
  "sources": [
   {
    "name": "BBC News",
@@ -7,22 +7,22 @@
     {
      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
      "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 02 Jan 2027 13:33:15 GMT"
+     "date": "Sat, 02 Jan 2027 19:14:51 GMT"
     },
     {
-     "title": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
-     "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 02 Jan 2027 11:15:04 GMT"
+     "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+     "link": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 02 Jan 2027 19:12:00 GMT"
     },
     {
      "title": "What we know about US and Israel's latest strikes on Iran",
      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 02 Jan 2027 14:05:09 GMT"
+     "date": "Sat, 02 Jan 2027 19:24:44 GMT"
     },
     {
-     "title": "Middle East conflict could tip world closer to recession, economist warns",
+     "title": "Middle East conflict likely to renew pressure on energy prices",
      "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 02 Jan 2027 10:51:56 GMT"
+     "date": "Sat, 02 Jan 2027 19:49:26 GMT"
     },
     {
      "title": "New snow and ice warnings issued as cold weather continues to grip UK",
@@ -50,9 +50,9 @@
    "name": "BBC Business",
    "items": [
     {
-     "title": "Middle East conflict could tip world closer to recession, economist warns",
+     "title": "Middle East conflict likely to renew pressure on energy prices",
      "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 02 Jan 2027 10:51:56 GMT"
+     "date": "Sat, 02 Jan 2027 19:49:26 GMT"
     },
     {
      "title": "How Pepsi lost its fizz in the soda wars",
@@ -140,7 +140,17 @@
    "name": "NPR",
    "items": [
     {
-     "title": "Trump holds news conference on renewed attacks on Iran",
+     "title": "'Whole Earth Catalog' co-creator and tech visionary Stewart Brand dies at 88",
+     "link": "https://www.npr.org/2027/01/02/nx-s1-5506165/stewart-brand-obituary-whole-earth-catalog",
+     "date": "Sat, 02 Jan 2027 12:42:23 -0500"
+    },
+    {
+     "title": "Photos: See the aftermath of U.S.-Israel strikes",
+     "link": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+     "date": "Sat, 02 Jan 2027 10:07:59 -0500"
+    },
+    {
+     "title": "Trump says attacks on Iran will continue until 'total victory'",
      "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
      "date": "Sat, 02 Jan 2027 08:06:16 -0500"
     },
@@ -150,7 +160,7 @@
      "date": "Sat, 02 Jan 2027 05:00:00 -0500"
     },
     {
-     "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+     "title": "Estrogen patches are having a moment — and they can be difficult to get",
      "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
      "date": "Sat, 02 Jan 2027 05:00:00 -0500"
     },
@@ -165,19 +175,9 @@
      "date": "Fri, 01 Jan 2027 20:13:46 -0500"
     },
     {
-     "title": "The U.S. and Israel have launched new strikes against Iran",
+     "title": "Trump says Iran's supreme leader killed in U.S.-Israeli airstrikes",
      "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
      "date": "Fri, 01 Jan 2027 18:48:46 -0500"
-    },
-    {
-     "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-     "date": "Fri, 01 Jan 2027 12:24:12 -0500"
-    },
-    {
-     "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
-     "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
-     "date": "Fri, 01 Jan 2027 09:44:40 -0500"
     }
    ]
   },
@@ -185,44 +185,44 @@
    "name": "Al Jazeera",
    "items": [
     {
-     "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
-     "link": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 14:01:19 +0000"
+     "title": "Qatar condemns Iranian drone attack on Doha school",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/qatar-condemns-iranian-drone-attack-on-doha-school?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 19:34:03 +0000"
     },
     {
-     "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 13:24:32 +0000"
+     "title": "Eisenkot ‘does not seek war’, Israeli FM says after renewed strikes on Iran",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eisenkot-does-not-seek-war-israeli-fm-says-after-renewed-strikes-on-iran?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 19:17:28 +0000"
     },
     {
-     "title": "How Trump calculated it was time to launch strikes against Iran again",
-     "link": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 13:10:36 +0000"
+     "title": "‘No cessation of fire’: Iran’s Supreme Leader orders troops",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/no-cessation-of-fire-irans-supreme-leader-orders-troops?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 19:01:11 +0000"
     },
     {
-     "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
-     "link": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 12:39:03 +0000"
+     "title": "Why Iran is targeting Gulf economies and civilians",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 18:41:42 +0000"
     },
     {
-     "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
-     "link": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 12:36:43 +0000"
+     "title": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+     "link": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 18:05:07 +0000"
     },
     {
-     "title": "Photos: Aftermath of US-Israeli strikes on Iran",
-     "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 12:08:01 +0000"
+     "title": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
+     "link": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 17:55:42 +0000"
     },
     {
-     "title": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 11:54:55 +0000"
+     "title": "What the new Congress means for Donald Trump",
+     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 17:49:02 +0000"
     },
     {
-     "title": "Iran’s top security official vows retaliation",
-     "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
-     "date": "Sat, 02 Jan 2027 11:38:43 +0000"
+     "title": "Trump’s strategy for the third phase of the Iran war",
+     "link": "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss",
+     "date": "Sat, 02 Jan 2027 17:28:48 +0000"
     }
    ]
   },
